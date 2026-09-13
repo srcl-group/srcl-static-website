@@ -1,0 +1,413 @@
+{
+  "generatedAt": "2026-06-03",
+  "total": 81,
+  "downloaded": 81,
+  "failed": [],
+  "assets": [
+    {
+      "path": "/assets/brand/srcl-logo.png",
+      "source": "https://srclgroup.com/assets/SRC-logo-BJoU_A9g.png",
+      "alt": "SRCL logo"
+    },
+    {
+      "path": "/assets/leadership/chairman.png",
+      "source": "https://i.ibb.co.com/fYStHwjg/chairman.png",
+      "alt": "Jubaida Akhter, Chairman"
+    },
+    {
+      "path": "/assets/leadership/managing-director.png",
+      "source": "https://i.ibb.co.com/bjZnkdhC/director.png",
+      "alt": "Abu Jubayer, Managing Director"
+    },
+    {
+      "path": "/assets/services/natural-resources.png",
+      "source": "https://i.ibb.co.com/VcKpSvpV/natural-resources-environment-ec.png",
+      "alt": "Natural Resources Management"
+    },
+    {
+      "path": "/assets/services/river-management.png",
+      "source": "https://i.ibb.co.com/Z60mN4ZR/a-river-with-rocks-in-it10-photo.png",
+      "alt": "River Management"
+    },
+    {
+      "path": "/assets/services/geoinformatics.png",
+      "source": "https://i.ibb.co.com/p6nKSBFt/geographic-information-system-gi.png",
+      "alt": "Geoinformatics and Spatial Technology"
+    },
+    {
+      "path": "/assets/services/conservation.png",
+      "source": "https://i.ibb.co.com/4nX3bWKZ/replanting-mangroves-forest-for.png",
+      "alt": "Nature Conservation and Ecosystem Restoration"
+    },
+    {
+      "path": "/assets/services/disaster-risk.png",
+      "source": "https://i.ibb.co.com/pr4khBsH/international-day-of-disaster-re.png",
+      "alt": "Disaster and Risk Management"
+    },
+    {
+      "path": "/assets/services/climate-change.png",
+      "source": "https://i.ibb.co.com/8gyxbf9L/stock-photo-climate-change-with.png",
+      "alt": "Climate Change"
+    },
+    {
+      "path": "/assets/hero/police-staff-college.jpg",
+      "source": "https://i.ibb.co.com/PGWWVkcY/police-staff-collage.jpg",
+      "alt": "Police Staff College Development"
+    },
+    {
+      "path": "/assets/hero/conservation-coxs-bazar.jpg",
+      "source": "https://i.ibb.co.com/SDfQHcyR/slide-Img-4.jpg",
+      "alt": "Conservation Efforts in Cox's Bazar"
+    },
+    {
+      "path": "/assets/hero/aerial-drone-survey.jpg",
+      "source": "https://i.ibb.co.com/0V84RZ7p/drone-survey.jpg",
+      "alt": "Aerial Drone Survey Insights"
+    },
+    {
+      "path": "/assets/hero/redmin-environmental.jpg",
+      "source": "https://i.ibb.co.com/d4CVS2Cp/readmin2.jpg",
+      "alt": "Environmental Impact of Redmin Project"
+    },
+    {
+      "path": "/assets/hero/rhd-infrastructure.jpg",
+      "source": "https://i.ibb.co.com/5hwf10kk/RHD.jpg",
+      "alt": "RHD Infrastructure and Development"
+    },
+    {
+      "path": "/assets/hero/undp-sustainable.jpg",
+      "source": "https://i.ibb.co.com/FkcmyG7f/slide-Img-8.jpg",
+      "alt": "UNDP Sustainable Development Projects"
+    },
+    {
+      "path": "/assets/hero/iga.jpg",
+      "source": "https://i.ibb.co.com/TBzM78BR/SAMAJIK-IGA.jpg",
+      "alt": "Income Generating Activities"
+    },
+    {
+      "path": "/assets/hero/sanitation.jpg",
+      "source": "https://i.ibb.co.com/0pCycCt2/slider-9-SRC-S-15n.jpg",
+      "alt": "Effective Sanitation System Management"
+    },
+    {
+      "path": "/assets/hero/haor.jpg",
+      "source": "https://i.ibb.co.com/C3Z0m6q6/Hour.jpg",
+      "alt": "Haor project"
+    },
+    {
+      "path": "/assets/hero/world-bank.jpg",
+      "source": "https://i.ibb.co.com/CpRVmgJV/BADC.jpg",
+      "alt": "World Bank Funded Project"
+    },
+    {
+      "path": "/assets/hero/fisheries.jpg",
+      "source": "https://i.ibb.co.com/fYkSYTp9/fishries.jpg",
+      "alt": "Fisheries Management Project"
+    },
+    {
+      "path": "/assets/hero/impact-assessment-1.jpg",
+      "source": "https://i.ibb.co.com/H3vKJyk/Whats-App-Image-2025-09-08-at-15-23-09-f4e6d2e7.jpg",
+      "alt": "Impact Assessment of Pond Sand Filter"
+    },
+    {
+      "path": "/assets/hero/impact-assessment-2.jpg",
+      "source": "https://i.ibb.co.com/tpKcBbSj/Whats-App-Image-2025-09-08-at-15-23-10-5a191c8a.jpg",
+      "alt": "Impact Assessment of Reverse Osmosis System"
+    },
+    {
+      "path": "/assets/hero/impact-assessment-3.jpg",
+      "source": "https://i.ibb.co.com/9mk5CSyC/Whats-App-Image-2025-09-08-at-15-23-10-76c9cd83.jpg",
+      "alt": "Groundwater salinity front study"
+    },
+    {
+      "path": "/assets/misc/handshake-businessmen.jpg",
+      "source": "https://srclgroup.com/assets/handshake-businessmen-DdseW_C_.jpg",
+      "alt": "Partnership handshake"
+    },
+    {
+      "path": "/assets/projects/regional-highways-rangpur.jpg",
+      "source": "https://i.ibb.co.com/pvztJc6T/road-development.jpg",
+      "alt": "Upgrading Regional Highways Phase 2 (Rangpur Zone)"
+    },
+    {
+      "path": "/assets/projects/pond-renovation-mymensingh.jpg",
+      "source": "https://i.ibb.co.com/hJxs7n2y/PXL-20250202-105018421.jpg",
+      "alt": "Renovation and Excavation of Pond, Mymensingh Division"
+    },
+    {
+      "path": "/assets/projects/pond-sand-filter-impact.jpg",
+      "source": "https://i.ibb.co.com/3yyvgk7B/images.jpg",
+      "alt": "Impact Assessment of Pond Sand Filter & RO System"
+    },
+    {
+      "path": "/assets/projects/heart-foundation-building.jpg",
+      "source": "https://i.ibb.co.com/dsg17tTM/IMG20231210114428.jpg",
+      "alt": "Academic Building for National Heart Foundation, Dhaka"
+    },
+    {
+      "path": "/assets/projects/chattogram-coxsbazar-4lane.jpg",
+      "source": "https://i.ibb.co.com/RpWnX3b9/IMG-20220823-091021-Riyan.jpg",
+      "alt": "Chattogram to Cox's Bazar Highway (N-1) 4-Lane Upgrade"
+    },
+    {
+      "path": "/assets/projects/fisheries-survey-system.jpg",
+      "source": "https://i.ibb.co.com/7tjYj4Bd/fisharies.jpg",
+      "alt": "Bangladesh Fisheries Survey System Development Project"
+    },
+    {
+      "path": "/assets/projects/berc-building.jpg",
+      "source": "https://i.ibb.co.com/JwX40zCZ/IMG20250106160402.jpg",
+      "alt": "Construction of the BERC Building"
+    },
+    {
+      "path": "/assets/projects/haor-hilip-calip.jpg",
+      "source": "https://i.ibb.co.com/G4g1jRF9/IMG20250225144547.jpg",
+      "alt": "Haor Infrastructure & Livelihood Improvement Project (HILIP/CALIP)"
+    },
+    {
+      "path": "/assets/projects/highway-n6-rajshahi.jpg",
+      "source": "https://i.ibb.co.com/1GjJXpNX/IMG-0431.jpg",
+      "alt": "National Highway N-6 Belpukur to Kathakhali 4-Lane Upgrade"
+    },
+    {
+      "path": "/assets/projects/narayanganj-transport-eqs.jpg",
+      "source": "https://i.ibb.co.com/Xx7pDyj8/evn-q-S.jpg",
+      "alt": "Environmental Quality Survey, Narayanganj City Corporation"
+    },
+    {
+      "path": "/assets/projects/inland-fisheries-stocktaking.jpg",
+      "source": "https://i.ibb.co.com/JRNcnQsL/IMG20250203121320.jpg",
+      "alt": "Stocktaking Report on Sustainable Inland Fisheries"
+    },
+    {
+      "path": "/assets/projects/gis-sufal-forest.jpg",
+      "source": "https://i.ibb.co.com/Zzf40bnC/gis.jpg",
+      "alt": "GIS Field Survey for Natural Capital Mapping (SUFAL)"
+    },
+    {
+      "path": "/assets/projects/iga-women-training.jpg",
+      "source": "https://i.ibb.co.com/fV7dJTvd/IMG20230912153224.jpg",
+      "alt": "IGA Training Project for Women (Phase 2)"
+    },
+    {
+      "path": "/assets/projects/chattogram-tax-building.jpg",
+      "source": "https://i.ibb.co.com/35qXw0YH/20220628-114423.jpg",
+      "alt": "Chattogram Tax Building Construction"
+    },
+    {
+      "path": "/assets/projects/redmin-eia.jpg",
+      "source": "https://i.ibb.co.com/6RyJkgyW/IMG-20221123-WA0002.jpg",
+      "alt": "Environmental Impact Assessment, Redmin Industries Ltd."
+    },
+    {
+      "path": "/assets/sisters/ros-con.png",
+      "source": "https://srclgroup.com/assets/Rose_Builders-removebg-Mk7XZhu0.png",
+      "alt": "Rose Builders and Construction (ROS-CON)"
+    },
+    {
+      "path": "/assets/sisters/crt.png",
+      "source": "https://srclgroup.com/assets/captain_rose_technology-CS7MxMaW.png",
+      "alt": "Captain Rose Technologies (CRT)"
+    },
+    {
+      "path": "/assets/sisters/pti.png",
+      "source": "https://srclgroup.com/assets/pti-removebg-C5Y2hSla.png",
+      "alt": "Professional Training Institute (PTI)"
+    },
+    {
+      "path": "/assets/sisters/carp.png",
+      "source": "https://srclgroup.com/assets/carp-D1i98aBw.png",
+      "alt": "Community Advancement for Rural People (CARP)"
+    },
+    {
+      "path": "/assets/sisters/rose-export-import.png",
+      "source": "https://srclgroup.com/assets/rose_import_export-CKcFAZBf.png",
+      "alt": "Rose Export Import"
+    },
+    {
+      "path": "/assets/sisters/rose-agro.png",
+      "source": "https://srclgroup.com/assets/rose_agro-removebg-BqvwHgBl.png",
+      "alt": "Rose Agro"
+    },
+    {
+      "path": "/assets/sisters/g-card.png",
+      "source": "https://srclgroup.com/assets/g-card-img-removebg-preview-removebg-preview-Dr9g91XS.png",
+      "alt": "G-card"
+    },
+    {
+      "path": "/assets/partners/agency-01.png",
+      "source": "https://i.ibb.co.com/ynzwHF60/images-5-removebg-preview.png",
+      "alt": "Government agency"
+    },
+    {
+      "path": "/assets/partners/agency-02.png",
+      "source": "https://i.ibb.co.com/v6b7HqL9/All-logo-01-removebg-preview.png",
+      "alt": "Government agency"
+    },
+    {
+      "path": "/assets/partners/agency-03.png",
+      "source": "https://i.ibb.co.com/bR3bbLML/images-3-removebg-preview.png",
+      "alt": "Government agency"
+    },
+    {
+      "path": "/assets/partners/agency-04.png",
+      "source": "https://i.ibb.co.com/3yzVm9Sv/grid-img-39-removebg-preview.png",
+      "alt": "Government agency"
+    },
+    {
+      "path": "/assets/partners/agency-05.png",
+      "source": "https://i.ibb.co.com/v48nSnnf/sarkari-niyog-13-removebg-preview.png",
+      "alt": "Government agency"
+    },
+    {
+      "path": "/assets/partners/baira.png",
+      "source": "https://i.ibb.co.com/Hf8g7R4F/baira-logo-removebg-preview.png",
+      "alt": "BAIRA"
+    },
+    {
+      "path": "/assets/partners/bfllfea.png",
+      "source": "https://i.ibb.co.com/b5tjz0Hq/BFLLFEA-removebg-preview.png",
+      "alt": "BFLLFEA"
+    },
+    {
+      "path": "/assets/partners/bsk.png",
+      "source": "https://i.ibb.co.com/TBSypfHD/BSK-English-Logo-Centre-v2-1024x-removebg-preview.png",
+      "alt": "BSK"
+    },
+    {
+      "path": "/assets/partners/dudak.png",
+      "source": "https://i.ibb.co.com/gb81h03L/dudak-logo-png-seeklogo-531956-removebg-preview.png",
+      "alt": "Dudok"
+    },
+    {
+      "path": "/assets/partners/agency-10.png",
+      "source": "https://i.ibb.co.com/8nsvpZwD/hq720-1-removebg-preview.png",
+      "alt": "Government agency"
+    },
+    {
+      "path": "/assets/partners/agency-11.png",
+      "source": "https://i.ibb.co.com/My1gcx5d/hq720-2-removebg-preview.png",
+      "alt": "Government agency"
+    },
+    {
+      "path": "/assets/partners/agency-12.png",
+      "source": "https://i.ibb.co.com/23jK6N30/image-removebg-preview.png",
+      "alt": "Government agency"
+    },
+    {
+      "path": "/assets/partners/shrom-kormoshon.png",
+      "source": "https://i.ibb.co.com/pBPWFxqv/shrom-and-kormoshon.png",
+      "alt": "Ministry of Labour and Employment"
+    },
+    {
+      "path": "/assets/partners/provashi-kollan-bank.png",
+      "source": "https://i.ibb.co.com/5X4FZ0ZT/provashi-kollan-bank.png",
+      "alt": "Probashi Kallyan Bank"
+    },
+    {
+      "path": "/assets/partners/bfllfea-2.png",
+      "source": "https://i.ibb.co.com/yBYp58B0/bfllfea.png",
+      "alt": "BFLLFEA"
+    },
+    {
+      "path": "/assets/partners/bbtaa.png",
+      "source": "https://i.ibb.co.com/bgxPwmhr/bbtaa.png",
+      "alt": "BBTAA"
+    },
+    {
+      "path": "/assets/partners/shilpakala-academy.png",
+      "source": "https://i.ibb.co.com/PGkWSJ8g/bangladesh-silpokola-acd.png",
+      "alt": "Bangladesh Shilpakala Academy"
+    },
+    {
+      "path": "/assets/partners/fire-service.png",
+      "source": "https://i.ibb.co.com/Kc4dZqfm/fire-briggrate.png",
+      "alt": "Fire Service and Civil Defence"
+    },
+    {
+      "path": "/assets/partners/pwd.png",
+      "source": "https://i.ibb.co.com/5W6fYL08/pwd.png",
+      "alt": "Public Works Department (PWD)"
+    },
+    {
+      "path": "/assets/partners/bangladesh-railway.png",
+      "source": "https://i.ibb.co.com/DfdBbCVd/bangladesh-railway.png",
+      "alt": "Bangladesh Railway"
+    },
+    {
+      "path": "/assets/partners/imed.png",
+      "source": "https://i.ibb.co.com/mFd2nN6j/imed.png",
+      "alt": "IMED"
+    },
+    {
+      "path": "/assets/partners/ict-division.png",
+      "source": "https://i.ibb.co.com/sdrDmSg9/ict-division.png",
+      "alt": "ICT Division"
+    },
+    {
+      "path": "/assets/partners/secondary-higher-education.png",
+      "source": "https://i.ibb.co.com/HD4r4SNq/mediom-and-higher-medium-eudcation-ministry.png",
+      "alt": "Directorate of Secondary and Higher Education"
+    },
+    {
+      "path": "/assets/partners/education-ministry.png",
+      "source": "https://i.ibb.co.com/vx39J6rg/education-ministry.png",
+      "alt": "Ministry of Education"
+    },
+    {
+      "path": "/assets/partners/dudok-2.png",
+      "source": "https://i.ibb.co.com/5xCf63tv/dodokk.png",
+      "alt": "Anti-Corruption Commission"
+    },
+    {
+      "path": "/assets/partners/dept-women-affairs.png",
+      "source": "https://i.ibb.co.com/ZRw8nr8D/department-of-woman-affirs.png",
+      "alt": "Department of Women Affairs"
+    },
+    {
+      "path": "/assets/partners/national-women-org.png",
+      "source": "https://i.ibb.co.com/BV1GxVwm/na-woman-org.png",
+      "alt": "National Women Organization"
+    },
+    {
+      "path": "/assets/partners/siu.png",
+      "source": "https://i.ibb.co.com/m5mfG7PX/siu.png",
+      "alt": "SIU"
+    },
+    {
+      "path": "/assets/partners/land-record-survey.png",
+      "source": "https://i.ibb.co.com/nhhgxBX/land-record-and-survay.png",
+      "alt": "Directorate of Land Records and Surveys"
+    },
+    {
+      "path": "/assets/partners/badc.png",
+      "source": "https://i.ibb.co.com/1Jv0SvRF/bd-aggreculture-corp.png",
+      "alt": "Bangladesh Agricultural Development Corporation"
+    },
+    {
+      "path": "/assets/partners/narayanganj-city.png",
+      "source": "https://i.ibb.co.com/GvxL9wk4/narayangong-city-corpuration.png",
+      "alt": "Narayanganj City Corporation"
+    },
+    {
+      "path": "/assets/partners/coast-guard.png",
+      "source": "https://i.ibb.co.com/gbSqBhRw/coust-guard-bd.png",
+      "alt": "Bangladesh Coast Guard"
+    },
+    {
+      "path": "/assets/partners/hbri.png",
+      "source": "https://i.ibb.co.com/dT5HBjF/hbri.png",
+      "alt": "Housing and Building Research Institute (HBRI)"
+    },
+    {
+      "path": "/assets/partners/land-reforms-board.png",
+      "source": "https://i.ibb.co.com/Kpbf59zC/land-correction-board.png",
+      "alt": "Land Reforms Board"
+    },
+    {
+      "path": "/assets/partners/dphe.png",
+      "source": "https://i.ibb.co.com/dC3H9QR/dphe-seeklogo.png",
+      "alt": "Department of Public Health Engineering (DPHE)"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+# SRCL (Sustainable Research and Consultancy Ltd.)
+
+> SRCL is a Dhaka-based, government-approved environmental research and engineering consultancy founded in 2014. It delivers environmental impact assessment, river and natural resource management, geoinformatics and GIS, remote sensing, climate and disaster resilience, and infrastructure advisory services across Bangladesh for government and international development clients.
+
+Founded: 2014. Headquarters: Al-Amin Millennium Tower, Suite #A11, 75-76 Kakrail, Dhaka-1217, Bangladesh. Licensed by the Register of Joint Stock (RJSC), Dhaka North City Corporation (DNCC), and the National Board of Revenue (NBR). Site is bilingual: English (`/en`) and Bangla (`/bn`).
+
+## Company
+
+- [About SRCL](https://srclgroup.com/en/about): Organization history, licensing, leadership, and approach.
+- [Contact](https://srclgroup.com/en/contact): Email, phone, and office address.
+- [Careers](https://srclgroup.com/en/career): Open vacancies, internships, and how to apply.
+
+## Expertise
+
+- [All divisions](https://srclgroup.com/en/expertise): Full list of SRCL's technical divisions.
+- [Ecology, Forestry & Biodiversity](https://srclgroup.com/en/expertise/ecology-forestry-biodiversity)
+- [River, Delta & Coastal Morphology](https://srclgroup.com/en/expertise/river-delta-coastal-morphology)
+- [Geoinformatics & GIS](https://srclgroup.com/en/expertise/geoinformatics-gis)
+- [Remote Sensing](https://srclgroup.com/en/expertise/remote-sensing)
+
+## Projects
+
+- [Project register](https://srclgroup.com/en/projects): ~200 completed and ongoing projects across Bangladesh, filterable by theme and district.
+
+## Impact
+
+- [Impact overview](https://srclgroup.com/en/impact): SRCL's social and environmental impact programmes.
+- [Plant Scholar](https://srclgroup.com/en/impact/plant-scholar): Tree-planting scholarship initiative.
+- [Youth Sustainability Challenge](https://srclgroup.com/en/impact/youth-sustainability-challenge): Youth sustainability competition and results.
+- [CSR & ESG Partnership](https://srclgroup.com/en/impact/csr-esg-partnership): Corporate social responsibility and ESG partnerships.
+
+## Resources
+
+- [Survey equipment & resources](https://srclgroup.com/en/resources)
+- [Carbon calculator](https://srclgroup.com/en/carbon-calculation)
+- [G-Card](https://srclgroup.com/en/g-card)
+
+## Contact
+
+Email: srcl.group.bd@gmail.com. Phone/WhatsApp: +880 1711459532. Address: Al-Amin Millennium Tower, Suite #A11, 75-76 Kakrail, Dhaka-1217, Bangladesh.

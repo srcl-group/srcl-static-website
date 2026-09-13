@@ -1,0 +1,467 @@
+﻿@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ============================================================
+   CANOPY DESIGN SYSTEM — SRCL
+   Canopy is the single source of truth for color. shadcn/ui
+   semantic tokens (below) are mapped onto Canopy values so any
+   shadcn component inherits the brand instead of a neutral theme.
+   ============================================================ */
+
+@theme {
+  /* ---- Fonts (CSS vars injected by next/font in layout.tsx) ---- */
+  --font-sans: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+  --font-bangla: var(--font-noto-sans-bengali), "Noto Sans Bengali", sans-serif;
+
+  /* ---- Brand greens (Olive-leaf ramp, anchored on #44841A) ---- */
+  --color-primary: #44841a; /* SRCL brand olive-green */
+  --color-on-primary: #ffffff;
+  --color-primary-container: #5fa524; /* brighter leaf — light stop of canopy gradient */
+  --color-on-primary-container: #16270a; /* deep olive */
+  --color-primary-fixed: #acd47a; /* soft leaf */
+  --color-primary-fixed-dim: #8cc63e; /* canopy leaf */
+  --color-on-primary-fixed: #16270a;
+  --color-on-primary-fixed-variant: #356814; /* deep leaf */
+  --color-inverse-primary: #acd47a;
+
+  /* ---- Secondary (deep olive — high-contrast headings) ---- */
+  --color-secondary: #356814; /* deep leaf */
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #e4f1d3; /* pale leaf */
+  --color-on-secondary-container: #16270a;
+  --color-secondary-fixed: #cce8a8;
+  --color-secondary-fixed-dim: #b6dd86;
+  --color-on-secondary-fixed: #16270a;
+  --color-on-secondary-fixed-variant: #2a5410;
+
+  /* ---- Tertiary ---- */
+  --color-tertiary: #356814;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #cce8a8;
+  --color-on-tertiary-container: #16270a;
+
+  /* ---- Surfaces & ink (olive-tinted) ---- */
+  --color-surface: #f8fbf3;
+  --color-surface-dim: #e3ecd3;
+  --color-surface-bright: #fcfef8;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f3f8e9;
+  --color-surface-container: #eef6e2; /* soft leaf wash / icon fills */
+  --color-surface-container-high: #e6f0d4;
+  --color-surface-container-highest: #dde9c6;
+  --color-on-surface: #16210c;
+  --color-on-surface-variant: #45533a;
+  --color-surface-variant: #dde9c6;
+  --color-background: #f8fbf3;
+  --color-on-background: #16210c;
+
+  /* ---- Inverse / deep olive (dark sections) ---- */
+  --color-inverse-surface: #152808;
+  --color-inverse-on-surface: #eef6e2;
+  --color-forest-deep: #152808; /* alias used in dark bands/footer */
+
+  /* ---- Lines ---- */
+  --color-outline: #6b7a5a;
+  --color-outline-variant: #cfe0b4;
+
+  /* ---- Status ---- */
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #410002;
+
+  /* ---- shadcn/ui semantic aliases → Canopy ---- */
+  --color-foreground: #16210c;
+  --color-card: #ffffff;
+  --color-card-foreground: #16210c;
+  --color-popover: #ffffff;
+  --color-popover-foreground: #16210c;
+  --color-primary-foreground: #ffffff;
+  --color-secondary-foreground: #ffffff;
+  --color-muted: #eef6e2;
+  --color-muted-foreground: #45533a;
+  --color-accent: #dde9c6;
+  --color-accent-foreground: #16210c;
+  --color-border: #cfe0b4;
+  --color-input: #cfe0b4;
+  --color-ring: #44841a;
+  --color-destructive: #ba1a1a;
+  --color-destructive-foreground: #ffffff;
+
+  /* ---- Spacing addition ---- */
+  --spacing-section: clamp(5rem, 8vw, 7.5rem); /* fluid 80 → 120px vertical rhythm */
+
+  /* ---- Radius scale ---- */
+  /* Sharp-corner theme: every box radius collapses to 0. Genuine circles
+     use `rounded-full` directly (avatars, dots, accent bars), unaffected. */
+  --radius-xs: 0;
+  --radius-sm: 0;
+  --radius-md: 0;
+  --radius-lg: 0;
+  --radius-xl: 0;
+  --radius-2xl: 0;
+  --radius-3xl: 0;
+}
+
+/* Plain :root mirror so `var(--radius*)` in shadcn arbitrary values resolves. */
+:root {
+  --radius: 0;
+  --radius-xs: 0;
+  --radius-sm: 0;
+  --radius-md: 0;
+  --radius-lg: 0;
+  --radius-xl: 0;
+  --radius-2xl: 0;
+  --radius-3xl: 0;
+}
+
+/* ============================================================
+   TYPOGRAPHIC ROLE CLASSES (family + size + weight + lh + tracking)
+   ============================================================ */
+@layer components {
+  /* Oversized stacked hero headline (split-hero layout). */
+  .font-display-hero {
+    font-family: var(--font-sans);
+    font-size: clamp(2.125rem, 0.9rem + 5vw, 4.75rem); /* ~34 → 76px */
+    font-weight: 800;
+    line-height: 1.02;
+    letter-spacing: -0.015em;
+  }
+  .font-display-lg {
+    font-family: var(--font-sans);
+    font-size: clamp(2.75rem, 1.7rem + 4.8vw, 4.5rem); /* ~44 → 72px */
+    font-weight: 700;
+    line-height: 1.04;
+    letter-spacing: -0.02em;
+  }
+  .font-display-md {
+    font-family: var(--font-sans);
+    font-size: clamp(2rem, 1.4rem + 2.6vw, 3rem); /* ~32 → 48px */
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: -0.015em;
+  }
+  .font-headline-lg {
+    font-family: var(--font-sans);
+    font-size: clamp(1.75rem, 1.4rem + 1.4vw, 2.25rem); /* ~28 → 36px */
+    font-weight: 600;
+    line-height: 1.18;
+    letter-spacing: -0.01em;
+  }
+  .font-headline-md {
+    font-family: var(--font-sans);
+    font-size: 1.75rem; /* 28px */
+    font-weight: 600;
+    line-height: 1.28;
+  }
+  .font-title-lg {
+    font-family: var(--font-sans);
+    font-size: 1.25rem; /* 20px */
+    font-weight: 600;
+    line-height: 1.4;
+  }
+  .font-body-lg {
+    font-family: var(--font-sans);
+    font-size: 1.125rem; /* 18px */
+    font-weight: 400;
+    line-height: 1.66;
+  }
+  .font-body-md {
+    font-family: var(--font-sans);
+    font-size: 1rem; /* 16px */
+    font-weight: 400;
+    line-height: 1.62;
+  }
+  .font-body-sm {
+    font-family: var(--font-sans);
+    font-size: 0.875rem; /* 14px */
+    font-weight: 400;
+    line-height: 1.57;
+  }
+  .font-data-display {
+    font-family: var(--font-sans);
+    font-size: clamp(2.75rem, 2rem + 3vw, 3.5rem); /* ~44 → 56px */
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    font-variant-numeric: tabular-nums;
+  }
+  .font-data-label {
+    font-family: var(--font-sans);
+    font-size: 0.8125rem; /* 13px */
+    font-weight: 500;
+    line-height: 1.38;
+    letter-spacing: 0.04em;
+  }
+  .font-label-caps {
+    font-family: var(--font-sans);
+    font-size: 0.75rem; /* 12px */
+    font-weight: 500;
+    line-height: 1.33;
+    letter-spacing: 0.04em;
+  }
+  .font-nav-link {
+    font-family: var(--font-sans);
+    font-size: 0.8125rem; /* 13px */
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+  }
+}
+
+/* ============================================================
+   CANOPY GRADIENT UTILITIES (gradient lives in surfaces, never text)
+   ============================================================ */
+@utility bg-canopy-gradient {
+  background-image: linear-gradient(135deg, #5fa524 0%, #44841a 60%, #356814 100%);
+}
+@utility bg-canopy-soft {
+  background-image: linear-gradient(135deg, #8cc63e 0%, #5fa524 65%, #44841a 100%);
+}
+
+/* ============================================================
+   BASE
+   ============================================================ */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background-color: var(--color-primary-fixed-dim);
+    color: var(--color-on-primary-fixed);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+  }
+  /* Interactive map districts: visible keyboard focus (SVG <g> outlines are unreliable, so ring the path) */
+  svg g[role="button"] {
+    outline: none;
+  }
+  svg g[role="button"]:focus-visible path {
+    stroke: var(--color-primary-fixed-dim);
+    stroke-width: 3;
+  }
+  /* Branded scrollbar — forest thumb on a pale leaf track. */
+  html {
+    scrollbar-color: var(--color-primary) var(--color-secondary-container);
+    scrollbar-width: thin;
+  }
+  ::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--color-secondary-container);
+  }
+  ::-webkit-scrollbar-thumb {
+    background-image: linear-gradient(
+      180deg,
+      var(--color-primary-container),
+      var(--color-primary) 60%,
+      var(--color-secondary)
+    );
+    border-radius: 9999px;
+    border: 3px solid var(--color-secondary-container);
+    transition: background-color var(--duration-normal, 300ms) ease;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background-image: linear-gradient(
+      180deg,
+      var(--color-primary),
+      var(--color-secondary)
+    );
+  }
+  /* shadcn components expect a sensible default border + ring color. */
+  * {
+    border-color: var(--color-border);
+  }
+}
+
+/* ============================================================
+   HELPERS
+   ============================================================ */
+@layer components {
+  /* Wide shell for media + grids: max 1600px, fluid gutters (no breakpoint cliffs) */
+  .container-canopy {
+    width: 100%;
+    max-width: 1600px;
+    margin-inline: auto;
+    padding-inline: clamp(1.25rem, 5vw, 6rem); /* 20 → 96px */
+  }
+  /* Capped measure for long-form prose so text never stretches in the wide shell */
+  .container-narrow {
+    width: 100%;
+    max-width: 760px; /* ~68ch */
+    margin-inline: auto;
+    padding-inline: clamp(1.25rem, 5vw, 6rem);
+  }
+
+  /* Square outlined arrow button — the universal CTA of the split-hero
+     layout language. Flat corners, hairline border, quiet 250ms hover. */
+  .arrow-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border: 1px solid var(--color-outline);
+    color: var(--color-on-surface);
+    background: transparent;
+    transition:
+      color 0.25s ease,
+      border-color 0.25s ease,
+      background-color 0.25s ease;
+  }
+  .arrow-btn:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+  }
+  /* Inverse variant for use on photos / dark surfaces. */
+  .arrow-btn--light {
+    border-color: rgba(255, 255, 255, 0.6);
+    color: #ffffff;
+  }
+  .arrow-btn--light:hover {
+    border-color: #ffffff;
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.12);
+  }
+
+  /* Vertical marquee column: holds two copies of its tiles, translated -50%
+     for a seamless loop. Alternate columns scroll the opposite way. Pauses on
+     hover. Reduced motion is handled in JS (a static grid is rendered), so no
+     animation runs in that case. */
+  .marquee-col {
+    display: flex;
+    flex-direction: column;
+    animation: marquee-y var(--marquee-dur, 32s) linear infinite;
+  }
+  .marquee-col.is-down {
+    animation-direction: reverse;
+  }
+  .marquee-group:hover .marquee-col {
+    animation-play-state: paused;
+  }
+
+  /* Horizontal marquee row: two copies of tiles, translateX -50% for seamless loop.
+     Used on mobile in place of vertical columns. */
+  .marquee-row {
+    display: flex;
+    flex-direction: row;
+    animation: marquee-x var(--marquee-dur, 32s) linear infinite;
+  }
+  .marquee-row.is-right {
+    animation-direction: reverse;
+  }
+  .marquee-group:hover .marquee-row {
+    animation-play-state: paused;
+  }
+
+  /* Managing Director portrait: animated "canopy light" backdrop behind the
+     transparent cutout. Soft blurred orbs drift like dappled sunlight through
+     leaves; the foliage silhouette sways at the base. */
+  .md-orb {
+    position: absolute;
+    border-radius: 9999px;
+    filter: blur(30px);
+    will-change: transform;
+  }
+  .md-orb-1 {
+    width: 60%;
+    height: 42%;
+    left: -12%;
+    top: 6%;
+    background: radial-gradient(circle, var(--color-primary-fixed-dim) 0%, transparent 70%);
+    opacity: 0.55;
+    animation: md-drift 15s ease-in-out infinite;
+  }
+  .md-orb-2 {
+    width: 48%;
+    height: 36%;
+    right: -10%;
+    top: 32%;
+    background: radial-gradient(circle, var(--color-primary-fixed) 0%, transparent 70%);
+    opacity: 0.5;
+    animation: md-drift 19s ease-in-out infinite reverse;
+  }
+  .md-orb-3 {
+    width: 66%;
+    height: 48%;
+    left: 8%;
+    bottom: -14%;
+    background: radial-gradient(circle, var(--color-secondary-fixed-dim) 0%, transparent 70%);
+    opacity: 0.45;
+    animation: md-drift 23s ease-in-out infinite;
+  }
+  .md-leaves {
+    transform-origin: bottom center;
+    animation: md-sway 9s ease-in-out infinite;
+  }
+}
+
+@keyframes marquee-y {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-50%);
+  }
+}
+
+@keyframes marquee-x {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes md-drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(7%, -6%, 0);
+  }
+}
+
+@keyframes md-sway {
+  0%,
+  100% {
+    transform: translateX(0) scaleY(1);
+  }
+  50% {
+    transform: translateX(-2.5%) scaleY(1.03);
+  }
+}
+
+/* Bangla font swap: any element inside a [lang="bn"] ancestor uses Noto Sans Bengali */
+:lang(bn) {
+  --font-sans: var(--font-bangla);
+}
+
+/* Reduced-motion safety net beneath JS gating */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
