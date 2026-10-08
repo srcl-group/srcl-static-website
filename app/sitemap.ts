@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/seo";
 import { PROJECTS } from "@/lib/projects";
+import { GALLERY_PROJECTS } from "@/lib/project-gallery";
 import { FLAGSHIP_DIVISIONS } from "@/lib/divisions";
 import { INITIATIVES } from "@/lib/csr";
 import { LOCALES, type Locale } from "@/lib/i18n";
@@ -18,6 +19,7 @@ const STATIC_ROUTES: readonly RouteEntry[] = [
   { path: "/about", changeFrequency: "monthly", priority: 0.8 },
   { path: "/expertise", changeFrequency: "monthly", priority: 0.8 },
   { path: "/projects", changeFrequency: "weekly", priority: 0.8 },
+  { path: "/project-gallery", changeFrequency: "monthly", priority: 0.6 },
   { path: "/impact", changeFrequency: "monthly", priority: 0.7 },
   { path: "/impact/plant-scholar", changeFrequency: "monthly", priority: 0.6 },
   { path: "/impact/youth-sustainability-challenge", changeFrequency: "monthly", priority: 0.6 },
@@ -72,5 +74,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     localizedEntries(`/projects/${p.slug}`, "yearly", 0.5)
   );
 
-  return [...staticEntries, ...divisionEntries, ...csrEntries, ...projectEntries];
+  const galleryEntries = GALLERY_PROJECTS.flatMap((project) =>
+    localizedEntries(`/project-gallery/${project.slug}`, "monthly", 0.5)
+  );
+
+  return [...staticEntries, ...divisionEntries, ...csrEntries, ...projectEntries, ...galleryEntries];
 }
