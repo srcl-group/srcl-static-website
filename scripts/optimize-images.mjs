@@ -13,7 +13,7 @@ import { fileURLToPath } from "node:url";
 import sharp from "sharp";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const DIRS = ["public/assets/projects", "public/assets/hero", "public/assets/leadership", "public/assets/plant-scholar", "public/assets/ysc"];
+const DIRS = ["public/assets/projects", "public/assets/hero", "public/assets/leadership", "public/assets/plant-scholar", "public/assets/ysc", "public/assets/about", "public/assets/services", "public/assets/impact", "public/assets/resources"];
 const MAX_WIDTH = 2000;
 const QUALITY = 80;
 const SIZE_THRESHOLD = 1_500_000; // only touch files > ~1.5MB

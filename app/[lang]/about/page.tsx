@@ -105,7 +105,7 @@ export default async function AboutPage({ params }: PageProps) {
               <Reveal>
                 <div className="relative aspect-[4/3] overflow-hidden rounded-lg border border-outline-variant/50 shadow-[0_24px_48px_-28px_rgba(28,42,30,0.4)]">
                   <Image
-                    src="/assets/about/about-page-hero.png"
+                    src="/assets/about/about-page-hero.webp"
                     alt="SRCL team members presenting, mentoring, and engaging with communities across field visits, training sessions, and public events."
                     fill
                     sizes="(max-width: 1024px) 100vw, 40vw"

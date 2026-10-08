@@ -38,7 +38,7 @@ export function WhoWeAre({ headline, lead, points }: WhoWeAreProps) {
             <Reveal delay={0.1} className="h-full">
               <div className="relative overflow-hidden rounded-lg border border-outline-variant/50 shadow-[0_24px_48px_-28px_rgba(28,42,30,0.4)]">
                 <Image
-                  src="/assets/about/multidisciplinary-team.png"
+                  src="/assets/about/multidisciplinary-team.webp"
                   alt="SRCL's multidisciplinary team: noise and water sampling in the field, riverbank survey work, and a project review meeting in the Dhaka office."
                   width={1536}
                   height={1024}

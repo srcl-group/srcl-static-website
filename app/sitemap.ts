@@ -5,6 +5,8 @@ import { FLAGSHIP_DIVISIONS } from "@/lib/divisions";
 import { INITIATIVES } from "@/lib/csr";
 import { LOCALES, type Locale } from "@/lib/i18n";
 
+export const dynamic = "force-static";
+
 interface RouteEntry {
   path: string;
   changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"];
