@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowUpRight, Briefcase, FileText, GraduationCap, Users, Compass, TrendingUp, Sprout, Satellite, type LucideIcon } from "lucide-react";
+import { ArrowUpRight, Briefcase, FileText, GraduationCap, Users, Compass, TrendingUp, Sprout, Satellite, Mail, type LucideIcon } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { PageHero } from "@/components/layout/PageHero";
 import { Reveal } from "@/components/ui/Reveal";
 import { Faq } from "@/components/faq/Faq";
+import { CAREER_EMAIL } from "@/lib/career-contact";
 import { pageMeta } from "@/lib/seo";
 import { getDictionary, isValidLocale, LOCALES } from "@/lib/i18n";
 import { notFound } from "next/navigation";
@@ -85,6 +86,30 @@ export default async function CareerPage({ params }: PageProps) {
         lead={p.lead}
         crumbs={[{ label: dict.nav.career }]}
       />
+
+      <section className="border-b border-outline-variant/40 bg-surface-container-low py-10" aria-labelledby="career-cv-heading">
+        <Container>
+          <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+            <div className="max-w-2xl">
+              <h2 id="career-cv-heading" className="font-headline-md text-on-surface">
+                {lang === "bn" ? "আপনার সিভি পাঠান" : "Send us your CV"}
+              </h2>
+              <p className="mt-3 font-body-md text-on-surface-variant">
+                {lang === "bn"
+                  ? "চাকরির সুযোগের জন্য আপনার সিভি ও একটি সংক্ষিপ্ত পরিচিতি আমাদের এইচআর টিমকে ইমেইল করুন।"
+                  : "Email your CV and a short introduction to our HR team for career opportunities."}
+              </p>
+            </div>
+            <a
+              href={`mailto:${CAREER_EMAIL}?subject=CV%20Submission%20-%20SRCL`}
+              className="inline-flex items-center gap-3 self-start rounded-md bg-canopy-gradient px-5 py-3 font-body-md font-semibold text-on-primary md:self-auto"
+            >
+              <Mail className="size-5 shrink-0" aria-hidden />
+              <span className="break-all">{CAREER_EMAIL}</span>
+            </a>
+          </div>
+        </Container>
+      </section>
 
       <section className="py-section">
         <Container>

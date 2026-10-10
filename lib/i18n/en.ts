@@ -408,7 +408,7 @@ export const dict: Dict = {
       messageLabel: "Message (optional)",
       submitLabel: "Submit Application",
       stubbedNotice:
-        "Online applications aren't open yet. Please email your CV to career.srclgroup.bd@gmail.com and we'll get back to you.",
+        "Please email your CV to hr.srclgroupbd@gmail.com to submit your application.",
       requiredError: "This field is required.",
       emailError: "Please enter a valid email.",
     },
@@ -417,7 +417,7 @@ export const dict: Dict = {
       title: "How to apply.",
       lead: "We keep the process simple and respectful of your time.",
       steps: [
-        "Application Submission: send your CV and a short cover note to career.srclgroup.bd@gmail.com, with the role title in the subject line.",
+        "Application Submission: send your CV and a short cover note to hr.srclgroupbd@gmail.com, with the role title in the subject line.",
         "CV Screening: our HR team reviews every application against the role's requirements.",
         "Shortlisting: candidates who best match the role are shortlisted and contacted.",
         "Written / Technical Assessment: shortlisted candidates may be asked to complete a short written or technical task relevant to the role.",

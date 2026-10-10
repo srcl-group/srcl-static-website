@@ -61,10 +61,10 @@ export default async function VacanciesPage({ params }: PageProps) {
             <div className="flex max-w-2xl flex-col items-start gap-4 rounded-xl border border-dashed border-outline-variant/70 bg-surface-container-lowest p-8 md:p-10">
               <p className="font-body-lg text-on-surface-variant text-pretty">{p.empty}</p>
               <a
-                href="mailto:career.srclgroup.bd@gmail.com"
+                href="mailto:hr.srclgroupbd@gmail.com"
                 className="inline-flex items-center gap-2 bg-canopy-gradient px-5 py-2.5 font-label-caps text-on-primary transition-transform duration-300 hover:-translate-y-0.5"
               >
-                career.srclgroup.bd@gmail.com
+                hr.srclgroupbd@gmail.com
               </a>
             </div>
           )}

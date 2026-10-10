@@ -55,7 +55,7 @@ export default async function HowToApplyPage({ params }: PageProps) {
           </ol>
 
           <a
-            href="mailto:career.srclgroup.bd@gmail.com"
+            href="mailto:hr.srclgroupbd@gmail.com"
             className="mt-10 inline-flex items-center gap-2 bg-canopy-gradient px-5 py-3 font-label-caps text-on-primary transition-transform duration-300 hover:-translate-y-0.5"
           >
             {p.cta}
