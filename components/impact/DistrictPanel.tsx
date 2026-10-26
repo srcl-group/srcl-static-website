@@ -1,14 +1,14 @@
 "use client";
 
 import React, { useRef, useCallback } from "react";
-import { coverImage, type Project } from "@/lib/projects";
+import type { MapProject } from "@/lib/map-projects";
 import type { DistrictId } from "@/lib/bd-geo";
 import Image from "next/image";
 
 interface DistrictPanelProps {
   selectedId: DistrictId | null;
   selectedName: string | null;
-  projects: Project[];
+  projects: MapProject[];
   nationwideCount: number;
   strings: {
     nationwideLabel: string;
@@ -65,7 +65,7 @@ export function DistrictPanel({ selectedName, projects, nationwideCount, strings
         className="mt-4 flex flex-col gap-4 overflow-y-auto pr-2 flex-1"
       >
         {projects.map((p) => {
-          const cover = coverImage(p);
+          const cover = p.cover;
           return (
           <li key={p.slug} className="border-l-2 border-primary-fixed-dim pl-4">
             <div className="w-full rounded-md overflow-hidden bg-on-surface/5">

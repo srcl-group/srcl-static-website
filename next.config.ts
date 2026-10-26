@@ -7,7 +7,10 @@ const nextConfig: NextConfig = {
   reactCompiler: true,
 
   images: {
-    unoptimized: true,
+    loader: "custom",
+    loaderFile: "./lib/image-loader.ts",
+    deviceSizes: [480, 768, 1200, 1920],
+    imageSizes: [128, 256],
     formats: ["image/avif", "image/webp"],
 
     remotePatterns: [

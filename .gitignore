@@ -16,6 +16,9 @@
 # next.js
 /.next/
 /out/
+/public/assets/optimized/
+/lib/image-manifest.json
+/hosting-backups/
 
 # production
 /build

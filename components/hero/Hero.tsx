@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -28,6 +28,10 @@ interface HeroProps {
   imageAlt: string;
 }
 
+const subscribeToMount = () => () => {};
+const clientMounted = () => true;
+const serverMounted = () => false;
+
 /**
  * Full-bleed cinematic hero: a muted, looping golden-hour skyline video under a
  * black gradient, with an orchestrated entrance for the headline, rotating
@@ -52,15 +56,22 @@ export function Hero({
   imageAlt,
 }: HeroProps) {
   const prefersReducedMotion = useReducedMotion();
-  // useReducedMotion only resolves to the real value on the client. Gate the
-  // reduced-motion branch behind mount so SSR and the first client render
-  // agree (both render the video + transforms); otherwise the structural
-  // difference triggers a hydration mismatch. Reduced motion is then applied
-  // post-mount: the video is removed and transforms become identity.
-  const [mounted, setMounted] = useState(false);
-  useEffect(() => setMounted(true), []);
+  // Keep server and hydration markup identical before applying motion preferences.
+  const mounted = useSyncExternalStore(subscribeToMount, clientMounted, serverMounted);
+  const [playVideo, setPlayVideo] = useState(false);
   const reduce = mounted && prefersReducedMotion;
   const sectionRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const media = window.matchMedia("(min-width: 640px) and (prefers-reduced-motion: no-preference)");
+    const connection = (navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } }).connection;
+    if (!media.matches || connection?.saveData || /(^|-)2g$/.test(connection?.effectiveType ?? "")) return;
+    let timer: ReturnType<typeof setTimeout>;
+    const schedule = () => { timer = setTimeout(() => setPlayVideo(media.matches), 1500); };
+    if (document.readyState === "complete") schedule();
+    else window.addEventListener("load", schedule, { once: true });
+    return () => { window.removeEventListener("load", schedule); clearTimeout(timer); };
+  }, []);
 
   const { scrollYProgress } = useScroll({
     target: sectionRef,
@@ -75,7 +86,7 @@ export function Hero({
     reduce
       ? {}
       : {
-          initial: { opacity: 0, y: 24 },
+          initial: false as const,
           animate: { opacity: 1, y: 0 },
           transition: { duration: 0.7, delay, ease: EASE_OUT },
         };
@@ -101,17 +112,15 @@ export function Hero({
           sizes="100vw"
           className="object-cover"
         />
-        {/* Video: sm+ only, decorative, muted, looping. Omitted entirely under
-            reduced motion so it is never fetched. */}
-        {!reduce && (
+        {/* Load the decorative video after the page, on desktop connections only. */}
+        {playVideo && !reduce && (
           <video
             className="absolute inset-0 hidden size-full object-cover sm:block"
             autoPlay
             muted
             loop
             playsInline
-            preload="metadata"
-            poster={poster}
+            preload="none"
             aria-hidden
             tabIndex={-1}
           >

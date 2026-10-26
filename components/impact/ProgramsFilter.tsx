@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import Image from "next/image";
 import {
   PROGRAM_TYPES,
   PROGRAM_TYPE_LABELS_BN,
@@ -66,6 +67,45 @@ export function ProgramsFilter({ programs, lang, strings }: ProgramsFilterProps)
           const title = isBn ? program.titleBn : program.titleEn;
           const type = isBn ? PROGRAM_TYPE_LABELS_BN[program.type] : program.type;
           const highlights = isBn ? program.highlightsBn : program.highlightsEn;
+
+          if (program.story) {
+            const paragraphs = isBn ? program.story.paragraphsBn : program.story.paragraphsEn;
+
+            return (
+              <article
+                key={program.slug}
+                className="overflow-hidden rounded-xl border border-outline-variant/60 bg-surface-container-lowest sm:col-span-2"
+              >
+                <div className="p-6 sm:p-8">
+                  <div className="flex flex-wrap items-center gap-x-4 gap-y-2 font-label-caps text-secondary">
+                    <span>{type}</span>
+                    <time dateTime={program.story.date} className="text-on-surface-variant">
+                      {isBn ? program.dateVenueBn : program.dateVenueEn}
+                    </time>
+                  </div>
+                  <h2 className="mt-3 font-title-lg text-on-surface">{title}</h2>
+                  <div className="mt-5 space-y-4 font-body-md text-on-surface-variant">
+                    {paragraphs.map((paragraph) => (
+                      <p key={paragraph}>{paragraph}</p>
+                    ))}
+                  </div>
+                </div>
+                <div className="grid gap-4 px-6 pb-6 sm:grid-cols-2 sm:px-8 sm:pb-8">
+                  {program.story.images.map((image) => (
+                    <Image
+                      key={image.src}
+                      src={image.src}
+                      alt={isBn ? image.altBn : image.altEn}
+                      width={image.width}
+                      height={image.height}
+                      sizes="(max-width: 639px) 100vw, (max-width: 1279px) 50vw, 600px"
+                      className="h-auto w-full rounded-lg"
+                    />
+                  ))}
+                </div>
+              </article>
+            );
+          }
 
           return (
             <article

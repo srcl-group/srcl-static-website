@@ -10,7 +10,7 @@ import {
   getNationwideProjects,
 } from "@/lib/district-projects";
 import { MapStats } from "./MapStats";
-import { DistrictMapClient } from "./DistrictMapClient";
+import { DeferredDistrictMap } from "./DeferredDistrictMap";
 
 interface MapStrings {
   title: string;
@@ -51,11 +51,10 @@ export function ImpactMap({ heading, stats, lang, map }: ImpactMapProps) {
         </div>
         <GrowthRule className="mb-10 mt-6 opacity-60" />
         <Reveal delay={0.1}>
-          <DistrictMapClient
+          <DeferredDistrictMap
             intro={map.intro}
             activeIds={activeIds}
             nameById={nameById}
-            projectsByDistrict={projectsByDistrict}
             nationwideCount={nationwideCount}
             strings={{
               nationwideLabel: map.nationwideLabel,

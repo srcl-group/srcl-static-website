@@ -154,7 +154,7 @@ function PartnerLogo({
       alt={alt}
       width={size}
       height={size}
-      loading="eager"
+      loading="lazy"
       onLoad={(e) => {
         const img = e.currentTarget;
         const ratio = img.naturalWidth / img.naturalHeight;

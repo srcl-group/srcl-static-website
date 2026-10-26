@@ -1,6 +1,6 @@
 /**
  * SRCL's Programs & Engagement activities (webinars, trainings, campaigns,
- * exhibitions, etc.). Static placeholder data for the front-end-only phase
+ * exhibitions, etc.). Static content including sample programs for the front-end-only phase
  * (see docs/superpowers/specs/2026-07-01-impact-section-design.md §8).
  * Pure data (RSC-safe), JSX-free.
  */
@@ -14,6 +14,7 @@ export type ProgramType =
   | "Campaign"
   | "Conference"
   | "Field Program"
+  | "Sports & Sponsorship"
   | "Other Program";
 
 export const PROGRAM_TYPES: readonly ProgramType[] = [
@@ -25,6 +26,7 @@ export const PROGRAM_TYPES: readonly ProgramType[] = [
   "Campaign",
   "Conference",
   "Field Program",
+  "Sports & Sponsorship",
   "Other Program",
 ];
 
@@ -37,6 +39,7 @@ export const PROGRAM_TYPE_LABELS_BN: Record<ProgramType, string> = {
   Campaign: "প্রচারণা",
   Conference: "সম্মেলন",
   "Field Program": "মাঠ কর্মসূচি",
+  "Sports & Sponsorship": "ক্রীড়া ও পৃষ্ঠপোষকতা",
   "Other Program": "অন্যান্য কর্মসূচি",
 };
 
@@ -57,9 +60,68 @@ export interface ImpactProgram {
   mediaBn: string;
   impactEn: string;
   impactBn: string;
+  story?: {
+    date: string;
+    paragraphsEn: readonly string[];
+    paragraphsBn: readonly string[];
+    images: readonly {
+      src: string;
+      altEn: string;
+      altBn: string;
+      width: number;
+      height: number;
+    }[];
+  };
 }
 
 export const IMPACT_PROGRAMS: readonly ImpactProgram[] = [
+  {
+    slug: "legacy-of-es-football",
+    titleEn: "SRCL Sponsors “Legacy of ES Football”",
+    titleBn: "“লিগ্যাসি অব ইএস ফুটবল” কর্মসূচিতে SRCL-এর পৃষ্ঠপোষকতা",
+    type: "Sports & Sponsorship",
+    dateVenueEn: "18 August 2026",
+    dateVenueBn: "১৮ আগস্ট ২০২৬",
+    objectiveEn: "Support youth development, sportsmanship, professional networking, and institutional collaboration.",
+    objectiveBn: "যুব উন্নয়ন, ক্রীড়াসুলভ মনোভাব, পেশাগত যোগাযোগ ও প্রাতিষ্ঠানিক সহযোগিতায় সহায়তা।",
+    participantsEn: "Distinguished members, stakeholders, and representatives of the ES community",
+    participantsBn: "ইএস কমিউনিটির বিশিষ্ট সদস্য, অংশীজন ও প্রতিনিধিবৃন্দ",
+    highlightsEn: ["SRCL sponsorship of Legacy of ES Football", "Mr. Abu Jubayer elected Environmental Secretary of the upcoming ESDAA Executive Committee"],
+    highlightsBn: ["লিগ্যাসি অব ইএস ফুটবলে SRCL-এর পৃষ্ঠপোষকতা", "আসন্ন ESDAA নির্বাহী কমিটির পরিবেশ সম্পাদক হিসেবে জনাব আবু জুবায়ের নির্বাচিত"],
+    mediaEn: "Programme photographs",
+    mediaBn: "কর্মসূচির আলোকচিত্র",
+    impactEn: "Supporting environmental stewardship, social responsibility, youth engagement, and sustainable community development.",
+    impactBn: "পরিবেশ সংরক্ষণ, সামাজিক দায়বদ্ধতা, যুব সম্পৃক্ততা ও টেকসই কমিউনিটি উন্নয়নে সহায়তা।",
+    story: {
+      date: "2026-08-18",
+      paragraphsEn: [
+        "On 18 August 2026, Sustainable Research & Consultancy Limited (SRCL) proudly sponsored the “Legacy of ES Football” programme, reaffirming its commitment to youth development, sportsmanship, professional networking, and institutional collaboration. The event brought together distinguished members, stakeholders, and representatives of the ES community to celebrate its legacy, shared values, and collective achievements.",
+        "A significant highlight of the programme was the election of Mr. Abu Jubayer, Chairman and Managing Director of SRCL, as the Environmental Secretary of the upcoming ESDAA Executive Committee. His election reflects the confidence placed in his leadership, professional experience, and longstanding commitment to environmental sustainability and responsible development.",
+        "SRCL extends its sincere congratulations to Mr. Abu Jubayer on this distinguished achievement and looks forward to his meaningful contribution to the committee. The company remains dedicated to supporting initiatives that promote environmental stewardship, social responsibility, youth engagement, and sustainable community development.",
+      ],
+      paragraphsBn: [
+        "১৮ আগস্ট ২০২৬ তারিখে সাসটেইনেবল রিসার্চ অ্যান্ড কনসালটেন্সি লিমিটেড (SRCL) গর্বের সঙ্গে “লিগ্যাসি অব ইএস ফুটবল” কর্মসূচিতে পৃষ্ঠপোষকতা করে। এর মাধ্যমে যুব উন্নয়ন, ক্রীড়াসুলভ মনোভাব, পেশাগত যোগাযোগ ও প্রাতিষ্ঠানিক সহযোগিতার প্রতি প্রতিষ্ঠানটি তার অঙ্গীকার পুনর্ব্যক্ত করে। ইএস কমিউনিটির ঐতিহ্য, অভিন্ন মূল্যবোধ ও সম্মিলিত অর্জন উদ্‌যাপন করতে অনুষ্ঠানে বিশিষ্ট সদস্য, অংশীজন ও প্রতিনিধিরা একত্রিত হন।",
+        "কর্মসূচির একটি উল্লেখযোগ্য দিক ছিল আসন্ন ESDAA নির্বাহী কমিটির পরিবেশ সম্পাদক হিসেবে SRCL-এর চেয়ারম্যান ও ব্যবস্থাপনা পরিচালক জনাব আবু জুবায়েরের নির্বাচিত হওয়া। তাঁর এই নির্বাচন তাঁর নেতৃত্ব, পেশাগত অভিজ্ঞতা এবং পরিবেশগত স্থায়িত্ব ও দায়িত্বশীল উন্নয়নের প্রতি দীর্ঘদিনের অঙ্গীকারের ওপর আস্থার প্রতিফলন।",
+        "এই সম্মানজনক অর্জনের জন্য SRCL জনাব আবু জুবায়েরকে আন্তরিক অভিনন্দন জানায় এবং কমিটিতে তাঁর অর্থবহ অবদানের প্রত্যাশা করে। পরিবেশ সংরক্ষণ, সামাজিক দায়বদ্ধতা, যুব সম্পৃক্ততা ও টেকসই কমিউনিটি উন্নয়নকে এগিয়ে নেওয়ার উদ্যোগে সহায়তা করতে প্রতিষ্ঠানটি প্রতিশ্রুতিবদ্ধ।",
+      ],
+      images: [
+        {
+          src: "/assets/impact/legacy-of-es-football-community.jpeg",
+          altEn: "ES community members gathered for a group photograph indoors",
+          altBn: "ঘরের ভেতরে দলীয় আলোকচিত্রে ইএস কমিউনিটির সদস্যরা",
+          width: 1600,
+          height: 1200,
+        },
+        {
+          src: "/assets/impact/legacy-of-es-football-team.jpeg",
+          altEn: "Football players and ES community members with a trophy and Legacy Football banner on the field",
+          altBn: "মাঠে ট্রফি ও লিগ্যাসি ফুটবলের ব্যানারসহ ফুটবল খেলোয়াড় ও ইএস কমিউনিটির সদস্যরা",
+          width: 1600,
+          height: 1200,
+        },
+      ],
+    },
+  },
   {
     slug: "climate-change-webinar",
     titleEn: "Climate Change Webinar",

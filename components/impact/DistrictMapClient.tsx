@@ -2,16 +2,16 @@
 
 import { useMemo, useState, useRef, useEffect } from "react";
 import type { DistrictId } from "@/lib/bd-geo";
-import type { Project } from "@/lib/projects";
+import type { MapProjects } from "@/lib/map-projects";
 import { DistrictMap } from "./DistrictMap";
 import { MapTooltip } from "./MapTooltip";
 import { DistrictPanel } from "./DistrictPanel";
 
-interface DistrictMapClientProps {
+export interface DistrictMapClientProps {
   intro: string;
   activeIds: DistrictId[];
   nameById: Record<DistrictId, string>;
-  projectsByDistrict: Partial<Record<DistrictId, Project[]>>;
+  projectsByDistrict: MapProjects;
   nationwideCount: number;
   strings: {
     nationwideLabel: string;
@@ -59,8 +59,6 @@ export function DistrictMapClient({
       setMapHeight(el.getBoundingClientRect().height);
     });
     ro.observe(el);
-    // initial
-    setMapHeight(el.getBoundingClientRect().height);
     return () => ro.disconnect();
   }, []);
 

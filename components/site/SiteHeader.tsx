@@ -131,6 +131,7 @@ export function SiteHeader({ navTree, contactHref, contactLabel, lang }: SiteHea
             alt="SRCL"
             width={1220}
             height={394}
+            sizes="180px"
             className="h-14 w-auto shrink-0"
             priority
           />

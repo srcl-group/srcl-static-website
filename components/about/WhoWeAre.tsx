@@ -43,7 +43,7 @@ export function WhoWeAre({ headline, lead, points }: WhoWeAreProps) {
                   width={1536}
                   height={1024}
                   sizes="(max-width: 1024px) 100vw, 58vw"
-                  priority
+                  loading="lazy"
                   className="h-auto w-full"
                 />
               </div>
