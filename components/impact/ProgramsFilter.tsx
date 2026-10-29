@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useState, type CSSProperties } from "react";
 import Image from "next/image";
 import {
   PROGRAM_TYPES,
@@ -90,7 +90,12 @@ export function ProgramsFilter({ programs, lang, strings }: ProgramsFilterProps)
                     ))}
                   </div>
                 </div>
-                <div className="grid gap-4 px-6 pb-6 sm:grid-cols-2 sm:px-8 sm:pb-8">
+                <div
+                  className="grid items-start gap-4 px-6 pb-6 sm:[grid-template-columns:var(--story-image-columns)] sm:px-8 sm:pb-8"
+                  style={{
+                    "--story-image-columns": program.story.images.map((image) => `${image.width / image.height}fr`).join(" "),
+                  } as CSSProperties}
+                >
                   {program.story.images.map((image) => (
                     <Image
                       key={image.src}

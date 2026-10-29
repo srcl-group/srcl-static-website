@@ -76,6 +76,59 @@ export interface ImpactProgram {
 
 export const IMPACT_PROGRAMS: readonly ImpactProgram[] = [
   {
+    slug: "second-international-climate-camp-nepal",
+    titleEn: "SRCL at the 2nd International Climate Camp, Nepal",
+    titleBn: "নেপালের দ্বিতীয় আন্তর্জাতিক জলবায়ু ক্যাম্পে SRCL",
+    type: "Conference",
+    dateVenueEn: "7–11 July 2026 · Kathmandu & Pokhara, Nepal",
+    dateVenueBn: "৭–১১ জুলাই ২০২৬ · কাঠমান্ডু ও পোখারা, নেপাল",
+    objectiveEn: "Exchange knowledge and promote collaborative climate action through regional cooperation.",
+    objectiveBn: "আঞ্চলিক সহযোগিতার মাধ্যমে জ্ঞান বিনিময় ও সম্মিলিত জলবায়ু উদ্যোগকে এগিয়ে নেওয়া।",
+    participantsEn: "Climate leaders, researchers, development practitioners, and youth representatives from across the region",
+    participantsBn: "অঞ্চলের জলবায়ু নেতৃত্ব, গবেষক, উন্নয়নকর্মী ও যুব প্রতিনিধিরা",
+    highlightsEn: [
+      "SRCL participated as an organizing partner, represented by Managing Director Mr. Abu Jubayer",
+      "Shared Bangladesh's experiences in sustainability, climate resilience, and environmental research",
+    ],
+    highlightsBn: [
+      "ব্যবস্থাপনা পরিচালক জনাব আবু জুবায়েরের প্রতিনিধিত্বে আয়োজক সহযোগী হিসেবে SRCL-এর অংশগ্রহণ",
+      "টেকসই উন্নয়ন, জলবায়ু সহনশীলতা ও পরিবেশ গবেষণায় বাংলাদেশের অভিজ্ঞতা বিনিময়",
+    ],
+    mediaEn: "Photographs from the 2nd International Climate Camp in Nepal",
+    mediaBn: "নেপালের দ্বিতীয় আন্তর্জাতিক জলবায়ু ক্যাম্পের আলোকচিত্র",
+    impactEn: "Strengthening partnerships and international cooperation for science-based climate action and resilience.",
+    impactBn: "বিজ্ঞানভিত্তিক জলবায়ু উদ্যোগ ও সহনশীলতার জন্য অংশীদারত্ব ও আন্তর্জাতিক সহযোগিতা জোরদার করা।",
+    story: {
+      date: "2026-07-07",
+      paragraphsEn: [
+        "Sustainable Research & Consultancy Limited (SRCL) proudly participated as an Organizing Partner of the 2nd International Climate Camp, Nepal, represented by our Managing Director, Mr. Abu Jubayer.",
+        "The event brought together climate leaders, researchers, development practitioners, and youth representatives from across the region to exchange knowledge and promote collaborative climate action. As an organizing partner and active participant, SRCL contributed to supporting this important regional initiative while strengthening partnerships and sharing Bangladesh's experiences in sustainability, climate resilience, and environmental research.",
+        "SRCL's involvement as an organizing partner reflects its continued commitment to advancing innovative, science-based solutions, empowering climate action, and fostering international cooperation for a more sustainable and climate-resilient future.",
+      ],
+      paragraphsBn: [
+        "সাসটেইনেবল রিসার্চ অ্যান্ড কনসালটেন্সি লিমিটেড (SRCL) নেপালে অনুষ্ঠিত দ্বিতীয় আন্তর্জাতিক জলবায়ু ক্যাম্পে আয়োজক সহযোগী হিসেবে অংশগ্রহণ করে। প্রতিষ্ঠানের পক্ষে প্রতিনিধিত্ব করেন আমাদের ব্যবস্থাপনা পরিচালক জনাব আবু জুবায়ের।",
+        "জ্ঞান বিনিময় ও সম্মিলিত জলবায়ু উদ্যোগকে এগিয়ে নিতে এই আয়োজনে অঞ্চলের জলবায়ু নেতৃত্ব, গবেষক, উন্নয়নকর্মী ও যুব প্রতিনিধিরা একত্রিত হন। আয়োজক সহযোগী ও সক্রিয় অংশগ্রহণকারী হিসেবে SRCL এই গুরুত্বপূর্ণ আঞ্চলিক উদ্যোগে সহায়তা করে। একই সঙ্গে অংশীদারত্ব জোরদার এবং টেকসই উন্নয়ন, জলবায়ু সহনশীলতা ও পরিবেশ গবেষণায় বাংলাদেশের অভিজ্ঞতা বিনিময়ে ভূমিকা রাখে।",
+        "আয়োজক সহযোগী হিসেবে SRCL-এর এই সম্পৃক্ততা উদ্ভাবনী ও বিজ্ঞানভিত্তিক সমাধান এগিয়ে নেওয়া, জলবায়ু উদ্যোগকে শক্তিশালী করা এবং আরও টেকসই ও জলবায়ু সহনশীল ভবিষ্যতের জন্য আন্তর্জাতিক সহযোগিতা বৃদ্ধির প্রতি প্রতিষ্ঠানের অব্যাহত অঙ্গীকারকে তুলে ধরে।",
+      ],
+      images: [
+        {
+          src: "/assets/impact/nepal-climate-camp-speaker.jpeg",
+          altEn: "A speaker at the podium of the 2nd International Climate Camp in Nepal",
+          altBn: "নেপালের দ্বিতীয় আন্তর্জাতিক জলবায়ু ক্যাম্পের মঞ্চে বক্তব্যরত একজন বক্তা",
+          width: 960,
+          height: 1280,
+        },
+        {
+          src: "/assets/impact/nepal-climate-camp-participants.jpeg",
+          altEn: "Participants gathered for a group photograph at the 2nd International Climate Camp in Nepal",
+          altBn: "নেপালের দ্বিতীয় আন্তর্জাতিক জলবায়ু ক্যাম্পে দলীয় আলোকচিত্রে অংশগ্রহণকারীরা",
+          width: 1600,
+          height: 900,
+        },
+      ],
+    },
+  },
+  {
     slug: "legacy-of-es-football",
     titleEn: "SRCL Sponsors “Legacy of ES Football”",
     titleBn: "“লিগ্যাসি অব ইএস ফুটবল” কর্মসূচিতে SRCL-এর পৃষ্ঠপোষকতা",
