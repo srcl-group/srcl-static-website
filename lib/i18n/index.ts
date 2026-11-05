@@ -25,6 +25,7 @@ export interface Dict {
     youthSustainabilityChallenge: string;
     mediaEvents: string;
     surveyEquipment: string;
+    courses: string;
     researchPublication: string;
     viewAllDivisions: string;
     viewAllImpact: string;

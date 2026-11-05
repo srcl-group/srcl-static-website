@@ -20,6 +20,7 @@ export const dict: Dict = {
     youthSustainabilityChallenge: "Youth Sustainability Challenge",
     mediaEvents: "Media & Events",
     surveyEquipment: "Survey Equipment",
+    courses: "Courses",
     researchPublication: "Research Publication",
     viewAllDivisions: "View all divisions",
     viewAllImpact: "Impact overview",

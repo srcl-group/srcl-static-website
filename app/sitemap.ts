@@ -29,6 +29,7 @@ const STATIC_ROUTES: readonly RouteEntry[] = [
   { path: "/impact/csr-esg-partnership", changeFrequency: "monthly", priority: 0.6 },
   { path: "/impact/media-events", changeFrequency: "monthly", priority: 0.6 },
   { path: "/resources", changeFrequency: "monthly", priority: 0.7 },
+  { path: "/resources/courses", changeFrequency: "monthly", priority: 0.6 },
   { path: "/resources/research-publication", changeFrequency: "monthly", priority: 0.6 },
   { path: "/career", changeFrequency: "weekly", priority: 0.7 },
   { path: "/career/vacancies", changeFrequency: "weekly", priority: 0.7 },

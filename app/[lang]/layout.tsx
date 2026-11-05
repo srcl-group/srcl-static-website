@@ -103,6 +103,7 @@ export default async function LangLayout({ children, params }: LangLayoutProps) 
       href: `/${lang}/resources`,
       children: [
         { label: dict.nav.surveyEquipment, href: `/${lang}/resources` },
+        { label: dict.nav.courses, href: `/${lang}/resources/courses` },
         { label: dict.nav.carbon, href: `/${lang}/carbon-calculation` },
         { label: dict.nav.gcard, href: `/${lang}/g-card` },
         { label: dict.nav.researchPublication, href: `/${lang}/resources/research-publication` },
