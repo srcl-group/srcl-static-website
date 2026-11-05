@@ -80,7 +80,7 @@ const COPY = {
     intro:
       "Build a strong foundation in GIS and remote sensing with ArcGIS 10.8. Learn spatial data, map creation, georeferencing, projections, buffering, overlay analysis, and Google Earth Pro.",
     instructor: "Instructor",
-    faculty: "IGRS Faculty",
+    faculty: "SRCL GIS Team",
     lessons: "Lessons",
     duration: "Duration",
     hours: "20 Hours",
@@ -113,7 +113,7 @@ const COPY = {
     intro:
       "ArcGIS 10.8 ব্যবহার করে জিআইএস ও রিমোট সেন্সিংয়ে শক্ত ভিত্তি তৈরি করুন। স্থানিক ডেটা, মানচিত্র তৈরি, জিওরেফারেন্সিং, প্রজেকশন, বাফার, ওভারলে বিশ্লেষণ এবং Google Earth Pro শিখুন।",
     instructor: "প্রশিক্ষক",
-    faculty: "IGRS ফ্যাকাল্টি",
+    faculty: "SRCL GIS Team",
     lessons: "পাঠ",
     duration: "সময়কাল",
     hours: "২০ ঘণ্টা",
