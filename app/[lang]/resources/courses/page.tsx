@@ -173,7 +173,7 @@ export default async function CoursesPage({ params }: PageProps) {
               </dl>
             </div>
 
-            <aside className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xl shadow-slate-900/10 lg:sticky lg:top-8 lg:z-10 lg:mt-16 lg:self-start">
+            <aside className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xl shadow-slate-900/10 lg:relative lg:top-16 lg:z-10 lg:self-start">
               <div className="relative flex min-h-48 items-center overflow-hidden bg-[#fff7e8] px-7 py-6 text-slate-950">
                 <div className="absolute -right-8 -top-20 size-52 rounded-full bg-amber-500" aria-hidden />
                 <div className="absolute -bottom-20 right-20 size-36 rounded-full bg-teal-700" aria-hidden />
