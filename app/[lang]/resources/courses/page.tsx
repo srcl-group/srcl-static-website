@@ -146,7 +146,7 @@ export default async function CoursesPage({ params }: PageProps) {
 
   return (
     <main id="main" className="flex-1 bg-white text-slate-900">
-      <section className="border-b border-slate-200 bg-white py-8 sm:py-10">
+      <section className="border-b border-slate-200 bg-white py-20 sm:py-10">
         <Container>
           <nav aria-label={lang === "bn" ? "ব্রেডক্রাম্ব" : "Breadcrumb"} className="mb-6 flex items-center gap-2 text-sm text-slate-500">
             <Link href={`/${lang}/resources/courses`} className="hover:text-teal-700">{c.crumbCourses}</Link>
@@ -154,7 +154,7 @@ export default async function CoursesPage({ params }: PageProps) {
             <span className="text-slate-700">{c.crumbGis}</span>
           </nav>
 
-          <div className="relative grid gap-9 lg:grid-cols-[minmax(0,1fr)_352px] lg:items-start lg:gap-12">
+          <div className="relative grid gap-9 lg:grid-cols-[minmax(0,1fr)_352px] lg:items-start lg:gap-12 lg:mt-24">
             <div>
               <div className="mb-5 flex flex-wrap gap-2">
                 <span className="inline-flex items-center gap-1.5 rounded-md bg-teal-700 px-3 py-1.5 text-xs font-semibold text-white">
