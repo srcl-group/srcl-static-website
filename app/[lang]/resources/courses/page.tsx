@@ -99,6 +99,10 @@ const COPY = {
     certificate: "Certificate of completion",
     selfPaced: "Learn at your own pace",
     footer: "Ask us about the next batch, course format, and enrollment.",
+    aboutTitle: "About this course",
+    aboutBody: "This beginner-friendly course introduces the core ideas and practical workflows used in GIS and remote sensing with ArcGIS Desktop 10.8 (ArcMap). It moves from spatial data basics and map setup to georeferencing, common analysis tools, and preparing a finished map.",
+    outcomesTitle: "What you’ll learn",
+    outcomes: ["Understand common spatial data types and coordinate systems.", "Create and format maps using ArcGIS Desktop tools.", "Apply introductory geoprocessing workflows and present map results."],
   },
   bn: {
     crumbCourses: "কোর্সসমূহ",
@@ -128,6 +132,10 @@ const COPY = {
     certificate: "কোর্স সমাপ্তির সনদ",
     selfPaced: "নিজের সুবিধামতো শিখুন",
     footer: "পরবর্তী ব্যাচ, কোর্সের ধরন ও ভর্তি সম্পর্কে জানতে যোগাযোগ করুন।",
+    aboutTitle: "এই কোর্স সম্পর্কে",
+    aboutBody: "এই প্রাথমিক পর্যায়ের কোর্সে ArcGIS Desktop 10.8 (ArcMap) ব্যবহার করে জিআইএস ও রিমোট সেন্সিংয়ের মূল ধারণা এবং ব্যবহারিক কাজ শেখানো হয়। স্থানিক ডেটা ও মানচিত্র সেটআপ থেকে শুরু করে জিওরেফারেন্সিং, সাধারণ বিশ্লেষণ টুল এবং চূড়ান্ত মানচিত্র প্রস্তুত করা পর্যন্ত ধাপে ধাপে আলোচনা করা হবে।",
+    outcomesTitle: "যা শিখবেন",
+    outcomes: ["স্থানিক ডেটার ধরন ও কোঅর্ডিনেট সিস্টেম সম্পর্কে ধারণা পাবেন।", "ArcGIS Desktop টুল দিয়ে মানচিত্র তৈরি ও বিন্যাস করতে পারবেন।", "প্রাথমিক জিওপ্রসেসিং কাজ করে মানচিত্রের ফলাফল উপস্থাপন করতে পারবেন।"],
   },
 } as const;
 
@@ -137,13 +145,13 @@ export default async function CoursesPage({ params }: PageProps) {
   const c = COPY[lang];
 
   return (
-    <main id="main" className="flex-1 bg-[#05091a] text-slate-100">
-      <section className="border-b border-slate-800 bg-[#0b1020] py-8 sm:py-10">
+    <main id="main" className="flex-1 bg-white text-slate-900">
+      <section className="border-b border-slate-200 bg-white py-8 sm:py-10">
         <Container>
-          <nav aria-label={lang === "bn" ? "ব্রেডক্রাম্ব" : "Breadcrumb"} className="mb-6 flex items-center gap-2 text-sm text-slate-400">
-            <Link href={`/${lang}/resources/courses`} className="hover:text-teal-300">{c.crumbCourses}</Link>
+          <nav aria-label={lang === "bn" ? "ব্রেডক্রাম্ব" : "Breadcrumb"} className="mb-6 flex items-center gap-2 text-sm text-slate-500">
+            <Link href={`/${lang}/resources/courses`} className="hover:text-teal-700">{c.crumbCourses}</Link>
             <span aria-hidden>›</span>
-            <span className="text-slate-300">{c.crumbGis}</span>
+            <span className="text-slate-700">{c.crumbGis}</span>
           </nav>
 
           <div className="grid gap-9 lg:grid-cols-[minmax(0,1fr)_352px] lg:items-center lg:gap-12">
@@ -155,17 +163,17 @@ export default async function CoursesPage({ params }: PageProps) {
                 <span className="rounded-md border border-teal-800 px-3 py-1.5 text-xs font-medium text-teal-300">{c.level}</span>
               </div>
               <h1 className="max-w-3xl text-balance text-3xl font-bold leading-tight tracking-tight sm:text-4xl">{c.title}</h1>
-              <p className="mt-5 max-w-3xl text-base leading-7 text-slate-300 sm:text-lg">{c.intro}</p>
+              <p className="mt-5 max-w-3xl text-base leading-7 text-slate-600 sm:text-lg">{c.intro}</p>
               <dl className="mt-7 flex flex-wrap gap-x-7 gap-y-4 text-sm">
-                <div className="flex items-center gap-2"><Globe className="size-4 text-teal-400" aria-hidden /><dt className="text-slate-400">{c.instructor}</dt><dd className="font-medium">{c.faculty}</dd></div>
-                <div className="flex items-center gap-2"><BarChart3 className="size-4 text-teal-400" aria-hidden /><dt className="text-slate-400">{c.level}</dt></div>
-                <div className="flex items-center gap-2"><BookOpen className="size-4 text-teal-400" aria-hidden /><dt className="text-slate-400">{c.lessons}</dt><dd>26</dd></div>
-                <div className="flex items-center gap-2"><Clock3 className="size-4 text-teal-400" aria-hidden /><dt className="text-slate-400">{c.duration}</dt><dd>{c.hours}</dd></div>
-                <div className="flex items-center gap-2"><Languages className="size-4 text-teal-400" aria-hidden /><dt className="text-slate-400">{c.language}</dt><dd>{c.bangla}</dd></div>
+                <div className="flex items-center gap-2"><Globe className="size-4 text-teal-700" aria-hidden /><dt className="text-slate-500">{c.instructor}</dt><dd className="font-medium">{c.faculty}</dd></div>
+                <div className="flex items-center gap-2"><BarChart3 className="size-4 text-teal-700" aria-hidden /><dt className="text-slate-500">{c.level}</dt></div>
+                <div className="flex items-center gap-2"><BookOpen className="size-4 text-teal-700" aria-hidden /><dt className="text-slate-500">{c.lessons}</dt><dd>26</dd></div>
+                <div className="flex items-center gap-2"><Clock3 className="size-4 text-teal-700" aria-hidden /><dt className="text-slate-500">{c.duration}</dt><dd>{c.hours}</dd></div>
+                <div className="flex items-center gap-2"><Languages className="size-4 text-teal-700" aria-hidden /><dt className="text-slate-500">{c.language}</dt><dd>{c.bangla}</dd></div>
               </dl>
             </div>
 
-            <aside className="overflow-hidden rounded-2xl border border-slate-800 bg-[#0b1020] shadow-xl shadow-black/20">
+            <aside className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xl shadow-slate-900/10">
               <div className="relative flex min-h-48 items-center overflow-hidden bg-[#fff7e8] px-7 py-6 text-slate-950">
                 <div className="absolute -right-8 -top-20 size-52 rounded-full bg-amber-500" aria-hidden />
                 <div className="absolute -bottom-20 right-20 size-36 rounded-full bg-teal-700" aria-hidden />
@@ -181,12 +189,12 @@ export default async function CoursesPage({ params }: PageProps) {
                 <a href={`mailto:${CONTACT.email}?subject=${encodeURIComponent("ArcGIS Desktop course enrollment")}`} className="mt-4 flex min-h-12 items-center justify-center gap-2 rounded-lg bg-teal-700 px-4 text-center text-sm font-semibold text-white transition-colors hover:bg-teal-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300">
                   {c.enroll}<ArrowRight className="size-4" aria-hidden />
                 </a>
-                <div className="mt-5 rounded-lg border border-slate-700 p-4">
-                  <p className="flex items-center gap-2 text-sm font-semibold"><CalendarDays className="size-4 text-teal-400" aria-hidden />{c.schedule}</p>
-                  <p className="mt-2 text-sm leading-5 text-slate-300">{c.dates}</p>
+                <div className="mt-5 rounded-lg border border-slate-200 p-4">
+                  <p className="flex items-center gap-2 text-sm font-semibold"><CalendarDays className="size-4 text-teal-700" aria-hidden />{c.schedule}</p>
+                  <p className="mt-2 text-sm leading-5 text-slate-600">{c.dates}</p>
                 </div>
                 <p className="mt-5 text-sm font-semibold">{c.includes}</p>
-                <ul className="mt-3 space-y-2.5 text-sm text-slate-300">
+                <ul className="mt-3 space-y-2.5 text-sm text-slate-700">
                   <li className="flex items-center gap-2"><BookOpen className="size-4 text-slate-500" aria-hidden />26 lessons · 13h</li>
                   <li className="flex items-center gap-2"><Video className="size-4 text-slate-500" aria-hidden />{c.videos}</li>
                   <li className="flex items-center gap-2"><Clock3 className="size-4 text-slate-500" aria-hidden />{c.hours}</li>
@@ -205,14 +213,14 @@ export default async function CoursesPage({ params }: PageProps) {
             <div className="mb-5 flex items-end justify-between gap-4">
               <div>
                 <h2 className="text-xl font-semibold">{c.content}</h2>
-                <p className="mt-1 text-sm text-slate-400">{c.contentCount}</p>
+                <p className="mt-1 text-sm text-slate-500">{c.contentCount}</p>
               </div>
-              <span className="hidden items-center gap-1 text-sm text-teal-400 sm:flex"><ChevronDown className="size-4" aria-hidden />{c.expand}</span>
+              <span className="hidden items-center gap-1 text-sm text-teal-700 sm:flex"><ChevronDown className="size-4" aria-hidden />{c.expand}</span>
             </div>
-            <div className="overflow-hidden rounded-xl border border-slate-800">
+            <div className="overflow-hidden rounded-xl border border-slate-200">
               {MODULES.map((module, i) => (
-                <details key={module.title} className="group border-b border-slate-800 last:border-b-0" open={i === 0}>
-                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 bg-[#0b1020] px-5 py-4 marker:hidden hover:bg-slate-900 [&::-webkit-details-marker]:hidden">
+                <details key={module.title} className="group border-b border-slate-200 last:border-b-0" open={i === 0}>
+                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 bg-white px-5 py-4 marker:hidden hover:bg-slate-50 [&::-webkit-details-marker]:hidden">
                     <span className="flex min-w-0 items-start gap-4">
                       <ChevronDown className="mt-1 size-4 shrink-0 text-slate-500 transition-transform group-open:rotate-180" aria-hidden />
                       <span>
@@ -220,19 +228,37 @@ export default async function CoursesPage({ params }: PageProps) {
                         <span className="mt-0.5 block text-sm font-semibold sm:text-base">{module.title}</span>
                       </span>
                     </span>
-                    <span className="shrink-0 text-xs text-slate-400">{module.lessons.length} lessons</span>
+                    <span className="shrink-0 text-xs text-slate-500">{module.lessons.length} lessons</span>
                   </summary>
-                  <ul className="space-y-0 bg-[#05091a] px-5 py-1 sm:pl-14">
+                  <ul className="space-y-0 bg-slate-50 px-5 py-1 sm:pl-14">
                     {module.lessons.map((lesson) => (
-                      <li key={lesson} className="flex items-center gap-3 border-t border-slate-800/70 py-3 text-sm text-slate-300">
-                        <Video className="size-4 shrink-0 text-blue-400" aria-hidden />{lesson}
+                      <li key={lesson} className="flex items-center gap-3 border-t border-slate-200 py-3 text-sm text-slate-700">
+                        <Video className="size-4 shrink-0 text-blue-600" aria-hidden />{lesson}
                       </li>
                     ))}
                   </ul>
                 </details>
               ))}
             </div>
-            <p className="mt-6 text-sm leading-6 text-slate-400">{c.footer}</p>
+            <p className="mt-6 text-sm leading-6 text-slate-500">{c.footer}</p>
+          </div>
+        </Container>
+      </section>
+
+      <section className="border-t border-slate-200 bg-slate-50 py-10 sm:py-14">
+        <Container>
+          <div className="max-w-3xl">
+            <h2 className="text-2xl font-semibold tracking-tight">{c.aboutTitle}</h2>
+            <p className="mt-4 text-base leading-7 text-slate-600">{c.aboutBody}</p>
+            <h3 className="mt-8 text-lg font-semibold">{c.outcomesTitle}</h3>
+            <ul className="mt-3 space-y-3 text-sm leading-6 text-slate-700">
+              {c.outcomes.map((outcome) => (
+                <li key={outcome} className="flex gap-3">
+                  <span aria-hidden className="mt-2 size-1.5 shrink-0 rounded-full bg-teal-700" />
+                  <span>{outcome}</span>
+                </li>
+              ))}
+            </ul>
           </div>
         </Container>
       </section>
