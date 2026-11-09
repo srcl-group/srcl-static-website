@@ -9,14 +9,15 @@
   color: var(--course-ink);
 }
 
-.details > div {
+.details {
+  display: grid;
+  gap: 3rem;
   margin-top: 3.5rem;
-  padding-top: 2.5rem;
-  border-top: 1px solid #e2e8f0;
 }
 
-.details > div:last-child {
-  padding: 2rem;
+.details > div:not(:last-child) {
+  padding-top: 2.5rem;
+  border-top: 1px solid #e2e8f0;
 }
 
 .details h2 {
@@ -37,8 +38,12 @@
 }
 
 @media (min-width: 640px) {
-  .details > div {
+  .details {
+    gap: 3.5rem;
     margin-top: 4rem;
+  }
+
+  .details > div:not(:last-child) {
     padding-top: 3rem;
   }
 }

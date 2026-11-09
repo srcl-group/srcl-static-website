@@ -56,9 +56,22 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
 
         <div className="grid items-start gap-x-10 gap-y-10 lg:grid-cols-[minmax(0,1fr)_360px] xl:gap-x-16">
           <section
-            className="min-w-0 lg:col-start-1 lg:row-start-1"
+            className="relative isolate min-w-0 overflow-hidden rounded-[22px] border border-primary/10 bg-[#f2faf2] px-6 pb-16 pt-8 sm:px-8 sm:pb-20 sm:pt-10 lg:col-start-1 lg:row-start-1"
             aria-labelledby="course-title"
           >
+            <Image
+              src="/assets/courses/gis-background-template.webp"
+              alt=""
+              fill
+              sizes="(max-width: 1023px) 100vw, 65vw"
+              preload
+              className="-z-20 object-cover object-bottom"
+              aria-hidden
+            />
+            <div
+              aria-hidden
+              className="absolute inset-0 -z-10 bg-linear-to-b from-white/60 via-white/40 to-transparent"
+            />
             <p className="mb-6 flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.2em] text-secondary">
               <span className="h-px w-7 bg-primary" aria-hidden />
               PTI ·{" "}
@@ -78,7 +91,7 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
             </div>
             <h1
               id="course-title"
-              className="max-w-3xl text-balance text-[2.5rem] font-semibold leading-[1.12] tracking-[-0.045em] sm:text-5xl xl:text-[3.5rem]"
+              className="max-w-3xl text-balance text-4xl font-semibold leading-[1.12] tracking-[-0.045em] sm:text-5xl xl:text-[3.25rem]"
             >
               {lang === "bn" ? (
                 <>
@@ -214,10 +227,13 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
                   download
                   className="mt-3 flex min-h-11 items-center justify-center gap-2 rounded-[10px] border border-slate-200 bg-white px-4 text-center text-sm font-semibold text-secondary transition-colors hover:border-primary/40 hover:bg-primary/5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
                 >
-                  <Download className="size-4" aria-hidden />
+                  <Download className="size-4 shrink-0" aria-hidden />
                   {lang === "bn"
                     ? "কোর্সের বিস্তারিত ডাউনলোড করুন"
                     : "Download course details"}
+                  <span className="text-[10px] font-normal text-slate-500">
+                    DOCX
+                  </span>
                 </a>
                 <div className="mt-5 flex items-center gap-4 rounded-[14px] border border-dashed border-slate-300 bg-slate-50/70 p-3">
                   <a
@@ -301,19 +317,20 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
               aria-label={
                 lang === "bn" ? "কোর্সের বিভাগসমূহ" : "Course sections"
               }
-              className="mb-10 flex gap-6 overflow-x-auto border-b border-slate-200 text-xs font-semibold sm:gap-8 sm:text-sm"
+              className="mb-10 flex flex-wrap gap-2 rounded-[14px] border border-slate-200 bg-slate-50/70 p-2 text-xs font-semibold sm:text-sm"
             >
               {[
                 ["curriculum", c.content],
                 ["about", c.aboutTitle],
                 ["facilitators", lang === "bn" ? "প্রশিক্ষক" : "Facilitators"],
+                ["schedule", lang === "bn" ? "সময়সূচি" : "Schedule"],
                 ["fees", lang === "bn" ? "ফি" : "Fees"],
                 ["payment", lang === "bn" ? "পেমেন্ট" : "Payment"],
-              ].map(([id, label], i) => (
+              ].map(([id, label]) => (
                 <a
                   key={id}
                   href={`#${id}`}
-                  className={`shrink-0 border-b-2 pb-4 transition-colors hover:border-primary hover:text-secondary ${i === 0 ? "border-primary text-secondary" : "border-transparent text-slate-500"}`}
+                  className="rounded-[8px] px-3 py-2.5 text-slate-600 transition-colors hover:bg-white hover:text-secondary focus-visible:bg-white focus-visible:text-secondary"
                 >
                   {label}
                 </a>
@@ -487,26 +504,7 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
                 </div>
               </div>
 
-              <section
-                id="payment"
-                className="scroll-mt-32 rounded-[18px] border border-pink-200 bg-pink-50/70 p-6 sm:p-8 mt-10"
-              >
-                <div className="flex flex-wrap items-center justify-between gap-3">
-                  <h2 className="text-xl font-semibold">
-                    {lang === "bn" ? "পেমেন্ট পদ্ধতি" : "Payment method"}
-                  </h2>
-                  <span className="rounded-full bg-white px-3 py-1 text-xs font-bold text-pink-700 ring-1 ring-pink-200">
-                    bKash · Send Money
-                  </span>
-                </div>
-                <p className="mt-3 text-sm leading-7 text-slate-600">
-                  {lang === "bn"
-                    ? "এই কোর্সের পেমেন্টের জন্য শুধু বিকাশ Send Money গ্রহণ করা হয়। নিবন্ধন ফরমে দেওয়া বিকাশ নম্বরে নির্ধারিত ফি পাঠান এবং ট্রানজ্যাকশন আইডি ফরমে জমা দিন।"
-                    : "bKash Send Money is the only supported payment method for this course. Send the applicable fee to the bKash number provided in the registration form, then enter the transaction ID in the form."}
-                </p>
-              </section>
-
-              <div className="scroll-mt-32">
+              <div id="schedule" className="scroll-mt-32">
                 <h2 className="text-2xl font-semibold tracking-tight">
                   {lang === "bn" ? "প্রশিক্ষণের সময়সূচি" : "Training schedule"}
                 </h2>
@@ -571,6 +569,63 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
                   </table>
                 </div>
               </div>
+
+              <section
+                id="payment"
+                className="scroll-mt-32 rounded-[18px] border border-pink-200 bg-pink-50/70 p-6 sm:p-8"
+              >
+                <div className="flex flex-wrap items-center justify-between gap-3">
+                  <h2 className="text-xl font-semibold">
+                    {lang === "bn" ? "পেমেন্ট পদ্ধতি" : "Payment method"}
+                  </h2>
+                  <span className="rounded-full bg-white px-3 py-1 text-xs font-bold text-pink-700 ring-1 ring-pink-200">
+                    bKash · Send Money
+                  </span>
+                </div>
+                <p className="mt-3 text-sm leading-7 text-slate-600">
+                  {lang === "bn"
+                    ? "এই কোর্সের পেমেন্টের জন্য শুধু বিকাশ Send Money গ্রহণ করা হয়।"
+                    : "bKash Send Money is the only supported payment method for this course."}
+                </p>
+                <ol className="mt-5 space-y-4">
+                  {(lang === "bn"
+                    ? [
+                        "নিবন্ধন ফরম থেকে বিকাশ নম্বর এবং আপনার প্রযোজ্য ফি জেনে নিন।",
+                        "বিকাশের Send Money অপশন ব্যবহার করে নির্ধারিত ফি পাঠান।",
+                        "ট্রানজ্যাকশন আইডি সংরক্ষণ করে নিবন্ধন ফরমে জমা দিন।",
+                      ]
+                    : [
+                        "Find the bKash number in the registration form and check your applicable fee.",
+                        "Use bKash Send Money to send the course fee.",
+                        "Save your transaction ID and submit it in the registration form.",
+                      ]
+                  ).map((step, index) => (
+                    <li
+                      key={step}
+                      className="flex gap-3 text-sm leading-6 text-slate-700"
+                    >
+                      <span
+                        className="flex size-7 shrink-0 items-center justify-center rounded-full bg-white text-xs font-bold text-pink-700 ring-1 ring-pink-200"
+                        aria-hidden
+                      >
+                        {index + 1}
+                      </span>
+                      {step}
+                    </li>
+                  ))}
+                </ol>
+                <a
+                  href={REGISTRATION_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-pink-800 underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-pink-700"
+                >
+                  {lang === "bn"
+                    ? "পেমেন্টের তথ্য ও নিবন্ধন ফরম"
+                    : "Payment details & registration form"}
+                  <ArrowRight className="size-4" aria-hidden />
+                </a>
+              </section>
 
               <div className="scroll-mt-32">
                 <h2 className="text-2xl font-semibold tracking-tight">
