@@ -22,6 +22,7 @@ import {
   GIS_TRAINING_STARTS_AT,
 } from "@/lib/courses/gis-training";
 import { CourseCountdown } from "./CourseCountdown";
+import { FacilitatorPortrait } from "./FacilitatorPortrait";
 import { Container } from "@/components/ui/Container";
 import type { Locale } from "@/lib/i18n";
 
@@ -33,18 +34,18 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
       <Container className="pb-16 pt-9 sm:pb-24 sm:pt-12">
         <nav
           aria-label={lang === "bn" ? "ব্রেডক্রাম্ব" : "Breadcrumb"}
-          className="mb-14 flex items-center gap-2 text-xs font-medium text-slate-500 sm:mb-16 lg:mb-20"
+          className="mb-14 flex min-w-0 items-center gap-2 text-xs font-medium text-slate-500 sm:mb-16 lg:mb-20"
         >
           <Link
             href={`/${lang}/resources`}
-            className="transition-colors hover:text-primary"
+            className="shrink-0 transition-colors hover:text-primary"
           >
             {lang === "bn" ? "রিসোর্স" : "Resources"}
           </Link>
           <span aria-hidden>/</span>
           <Link
             href={`/${lang}/resources/courses`}
-            className="text-secondary hover:underline"
+            className="shrink-0 text-secondary hover:underline"
           >
             {c.crumbCourses}
           </Link>
@@ -111,7 +112,10 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
               {c.intro}
             </p>
             <p className="mt-5 flex items-center gap-2 text-sm text-slate-600">
-              <GraduationCap className="size-5 text-primary" aria-hidden />
+              <GraduationCap
+                className="size-5 shrink-0 text-primary"
+                aria-hidden
+              />
               <span>
                 {c.instructor}{" "}
                 <strong className="font-semibold text-slate-900">
@@ -119,7 +123,7 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
                 </strong>
               </span>
             </p>
-            <dl className="mt-8 grid grid-cols-3 gap-3 border-y border-slate-200 py-5 sm:gap-6">
+            <dl className="mt-8 grid grid-cols-3 gap-3 rounded-[14px] border border-white/80 bg-white/85 p-4 shadow-sm sm:gap-6 sm:p-5">
               {[
                 {
                   icon: Layers3,
@@ -142,7 +146,10 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
               ].map(({ icon: Icon, label, value }) => (
                 <div key={label}>
                   <dt className="mb-2 flex items-center gap-1.5 text-[11px] text-slate-500 sm:text-xs">
-                    <Icon className="size-3.5 text-primary" aria-hidden />
+                    <Icon
+                      className="size-3.5 shrink-0 text-primary"
+                      aria-hidden
+                    />
                     {label}
                   </dt>
                   <dd className="text-xs font-semibold leading-5 sm:text-sm">
@@ -151,11 +158,6 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
                 </div>
               ))}
             </dl>
-            <p className="mt-4 text-xs text-slate-500">
-              {lang === "bn"
-                ? "ArcGIS (ArcMap) · হাতে-কলমে অনুশীলন"
-                : "ArcGIS (ArcMap) · Hands-on projects"}
-            </p>
           </section>
 
           <aside
@@ -170,6 +172,7 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
                   src="/assets/courses/gis-city-banner.webp"
                   alt=""
                   fill
+                  sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 360px"
                   className="-z-20 object-cover"
                   aria-hidden
                 />
@@ -204,6 +207,14 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
                     ? "শিক্ষার্থীদের আর্লি বার্ড ফি · ১৫ নভেম্বর পর্যন্ত"
                     : "Student early bird fee · until 15 November"}
                 </p>
+                <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-xs font-semibold text-secondary">
+                  <a href="#fees" className="underline underline-offset-4">
+                    {lang === "bn" ? "সব ফি দেখুন" : "View all fees"}
+                  </a>
+                  <a href="#payment" className="underline underline-offset-4">
+                    {lang === "bn" ? "বিকাশে পেমেন্ট" : "bKash payment"}
+                  </a>
+                </div>
                 <div className="mt-5">
                   <CourseCountdown
                     startsAt={GIS_TRAINING_STARTS_AT}
@@ -223,7 +234,7 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
                   />
                 </a>
                 <a
-                  href="/assets/courses/gis-training-module.docx"
+                  href="/assets/courses/GIS_Training_Module_Final.pdf"
                   download
                   className="mt-3 flex min-h-11 items-center justify-center gap-2 rounded-[10px] border border-slate-200 bg-white px-4 text-center text-sm font-semibold text-secondary transition-colors hover:border-primary/40 hover:bg-primary/5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
                 >
@@ -232,10 +243,10 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
                     ? "কোর্সের বিস্তারিত ডাউনলোড করুন"
                     : "Download course details"}
                   <span className="text-[10px] font-normal text-slate-500">
-                    DOCX
+                    PDF
                   </span>
                 </a>
-                <div className="mt-5 flex items-center gap-4 rounded-[14px] border border-dashed border-slate-300 bg-slate-50/70 p-3">
+                <div className="mt-5 flex items-center gap-3 rounded-[14px] border border-dashed border-slate-300 bg-slate-50/70 p-3 sm:gap-4">
                   <a
                     href={REGISTRATION_URL}
                     target="_blank"
@@ -251,10 +262,10 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
                           ? "জিআইএস প্রশিক্ষণের নিবন্ধন ফরম খুলতে কিউআর কোড স্ক্যান করুন"
                           : "Scan this QR code to open the GIS training registration form"
                       }
-                      className="size-28"
+                      className="size-24 sm:size-28"
                     />
                   </a>
-                  <div>
+                  <div className="min-w-0">
                     <p className="text-sm font-semibold">
                       {lang === "bn"
                         ? "স্ক্যান করে নিবন্ধন করুন"
@@ -326,6 +337,7 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
                 ["schedule", lang === "bn" ? "সময়সূচি" : "Schedule"],
                 ["fees", lang === "bn" ? "ফি" : "Fees"],
                 ["payment", lang === "bn" ? "পেমেন্ট" : "Payment"],
+                ["registration", lang === "bn" ? "নিবন্ধন" : "Registration"],
               ].map(([id, label]) => (
                 <a
                   key={id}
@@ -480,15 +492,23 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
                       key={facilitator.name}
                       className="rounded-[16px] border border-slate-200 bg-white p-6"
                     >
-                      <span
-                        aria-hidden
-                        className="mb-5 grid size-11 place-items-center rounded-full bg-primary/10 text-sm font-bold text-secondary"
-                      >
-                        {facilitator.name
-                          .split(" ")
-                          .map((word) => word[0])
-                          .join("")}
-                      </span>
+                      {facilitator.image ? (
+                        <FacilitatorPortrait
+                          src={facilitator.image}
+                          name={facilitator.name}
+                          lang={lang}
+                        />
+                      ) : (
+                        <span
+                          aria-hidden
+                          className="mb-5 grid size-24 place-items-center rounded-full bg-primary/10 text-xl font-bold text-secondary"
+                        >
+                          {facilitator.name
+                            .split(" ")
+                            .map((word) => word[0])
+                            .join("")}
+                        </span>
+                      )}
                       <h3 className="font-semibold">{facilitator.name}</h3>
                       <p className="mt-1 text-sm text-slate-500">
                         {facilitator.qualification}
@@ -520,7 +540,7 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
                   {lang === "bn" ? "নিবন্ধন ফি" : "Registration fees"}
                 </h2>
                 <div className="mt-5 overflow-x-auto rounded-[16px] border border-slate-200">
-                  <table className="w-full text-left text-sm">
+                  <table className="w-full min-w-[380px] text-left text-sm">
                     <caption className="sr-only">
                       {lang === "bn"
                         ? "অংশগ্রহণকারীর ধরন অনুযায়ী নিবন্ধন ফি, বাংলাদেশি টাকায়"
@@ -677,7 +697,7 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
                 </dl>
               </div>
 
-              <div className="scroll-mt-32">
+              <div id="registration" className="scroll-mt-32">
                 <h2 className="text-2xl font-semibold tracking-tight">
                   {lang === "bn" ? "নিবন্ধন প্রক্রিয়া" : "How to register"}
                 </h2>
