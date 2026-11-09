@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/seo";
 import { PROJECTS } from "@/lib/projects";
 import { GALLERY_PROJECTS } from "@/lib/project-gallery";
+import { COURSES } from "@/lib/courses";
 import { FLAGSHIP_DIVISIONS } from "@/lib/divisions";
 import { INITIATIVES } from "@/lib/csr";
 import { LOCALES, type Locale } from "@/lib/i18n";
@@ -79,5 +80,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     localizedEntries(`/project-gallery/${project.slug}`, "monthly", 0.5)
   );
 
-  return [...staticEntries, ...divisionEntries, ...csrEntries, ...projectEntries, ...galleryEntries];
+  const courseEntries = COURSES.flatMap((course) =>
+    localizedEntries(`/resources/courses/${course.slug}`, "monthly", 0.6)
+  );
+
+  return [...staticEntries, ...divisionEntries, ...csrEntries, ...projectEntries, ...galleryEntries, ...courseEntries];
 }
