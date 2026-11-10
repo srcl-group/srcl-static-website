@@ -77,7 +77,7 @@ export const REGISTRATION_URL = "https://forms.gle/aBJekTAr4Rq1FX4h9";
 export const FACILITATORS = [
   {
     name: "Zarjes Kader",
-    image: null,
+    image: "/assets/courses/zarjes-kader.webp",
     qualification: "MSc in IWE (DUET)",
     role: "Course Instructor | GIS & Water Modelling Specialist",
     experience:
