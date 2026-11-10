@@ -513,9 +513,11 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
                       <p className="mt-1 text-sm text-slate-500">
                         {facilitator.qualification}
                       </p>
-                      <p className="mt-2 text-sm font-medium text-secondary">
-                        {facilitator.role}
-                      </p>
+                      {facilitator.role && (
+                        <p className="mt-2 text-sm font-medium text-secondary">
+                          {facilitator.role}
+                        </p>
+                      )}
                       <p className="mt-2 text-sm leading-6 text-slate-600">
                         {facilitator.experience}
                       </p>

@@ -49,7 +49,7 @@ export function FacilitatorPortrait({
           width={96}
           height={96}
           sizes="96px"
-          className="size-24 rounded-full object-cover"
+          className="size-24 rounded-full object-cover object-top"
         />
         <span
           aria-hidden
