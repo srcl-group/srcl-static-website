@@ -204,8 +204,8 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
                 </div>
                 <p className="mt-2 text-xs leading-5 text-slate-500">
                   {lang === "bn"
-                    ? "শিক্ষার্থীদের আর্লি বার্ড ফি · ১৫ নভেম্বর পর্যন্ত"
-                    : "Student early bird fee · until 15 November"}
+                    ? "শিক্ষার্থীদের আর্লি বার্ড ফি · ১৮ নভেম্বর পর্যন্ত"
+                    : "Student early bird fee · until 18 November"}
                 </p>
                 <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-xs font-semibold text-secondary">
                   <a href="#fees" className="underline underline-offset-4">
@@ -234,7 +234,7 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
                   />
                 </a>
                 <a
-                  href="/assets/courses/GIS_Training_Module_Final.pdf"
+                  href="/assets/courses/gis-training-module-2026-11-10.pdf"
                   download
                   className="mt-3 flex min-h-11 items-center justify-center gap-2 rounded-[10px] border border-slate-200 bg-white px-4 text-center text-sm font-semibold text-secondary transition-colors hover:border-primary/40 hover:bg-primary/5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
                 >
@@ -588,6 +588,11 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
                     </tbody>
                   </table>
                 </div>
+                <p className="mt-4 text-sm leading-7 text-slate-600">
+                  {lang === "bn"
+                    ? "আর্লি বার্ড ফি পেতে ১৮ নভেম্বর ২০২৬-এর মধ্যে নিবন্ধন ও পেমেন্ট সম্পন্ন করতে হবে। ১৯–২২ নভেম্বর নিয়মিত ফি প্রযোজ্য হবে। তথ্য ও পেমেন্ট যাচাইয়ের পর নিবন্ধন নিশ্চিত করা হবে।"
+                    : "Complete registration and payment by 18 November 2026 to qualify for the early bird fee. Regular fees apply from 19–22 November. Registration is confirmed after your details and payment are verified."}
+                </p>
               </div>
 
               <section
@@ -607,17 +612,45 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
                     ? "এই কোর্সের পেমেন্টের জন্য শুধু বিকাশ Send Money গ্রহণ করা হয়।"
                     : "bKash Send Money is the only supported payment method for this course."}
                 </p>
+                <dl className="mt-5 space-y-3 rounded-[14px] border border-pink-200 bg-white p-4 text-sm">
+                  {[
+                    [
+                      lang === "bn" ? "বিকাশ নম্বর" : "bKash number",
+                      "+8801621544425",
+                    ],
+                    [
+                      lang === "bn" ? "অ্যাকাউন্টের ধরন" : "Account type",
+                      lang === "bn" ? "পার্সোনাল" : "Personal",
+                    ],
+                    [
+                      lang === "bn" ? "পেমেন্ট রেফারেন্স" : "Payment reference",
+                      lang === "bn"
+                        ? "অংশগ্রহণকারীর পূর্ণ নাম"
+                        : "Participant’s full name",
+                    ],
+                  ].map(([label, value]) => (
+                    <div
+                      key={label}
+                      className="flex flex-wrap justify-between gap-x-4 gap-y-1"
+                    >
+                      <dt className="text-slate-500">{label}</dt>
+                      <dd className="font-semibold text-slate-900">{value}</dd>
+                    </div>
+                  ))}
+                </dl>
                 <ol className="mt-5 space-y-4">
                   {(lang === "bn"
                     ? [
-                        "নিবন্ধন ফরম থেকে বিকাশ নম্বর এবং আপনার প্রযোজ্য ফি জেনে নিন।",
-                        "বিকাশের Send Money অপশন ব্যবহার করে নির্ধারিত ফি পাঠান।",
-                        "ট্রানজ্যাকশন আইডি সংরক্ষণ করে নিবন্ধন ফরমে জমা দিন।",
+                        "বিকাশ অ্যাপের Send Money অপশন থেকে +8801621544425 পার্সোনাল নম্বরটি লিখুন।",
+                        "আপনার অংশগ্রহণকারীর ধরন ও নিবন্ধনের তারিখ অনুযায়ী প্রযোজ্য ফি লিখুন।",
+                        "রেফারেন্স দেওয়ার সুযোগ থাকলে আপনার পূর্ণ নাম লিখুন।",
+                        "পেমেন্ট সম্পন্ন করে ট্রানজ্যাকশন আইডি (TrxID) সংরক্ষণ করুন এবং নিবন্ধন ফরমে জমা দিন।",
                       ]
                     : [
-                        "Find the bKash number in the registration form and check your applicable fee.",
-                        "Use bKash Send Money to send the course fee.",
-                        "Save your transaction ID and submit it in the registration form.",
+                        "Open bKash, select Send Money, and enter the Personal number +8801621544425.",
+                        "Enter the applicable fee for your participant category and registration date.",
+                        "Enter your full name in the reference field, where supported.",
+                        "Complete payment, save your transaction ID (TrxID), and submit it in the registration form.",
                       ]
                   ).map((step, index) => (
                     <li
@@ -634,6 +667,11 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
                     </li>
                   ))}
                 </ol>
+                <p className="mt-5 text-xs leading-6 text-slate-600">
+                  {lang === "bn"
+                    ? "নিবন্ধন ফরম জমা দেওয়ার আগে পেমেন্ট সম্পন্ন করুন। আয়োজক দল পেমেন্টের তথ্য যাচাইয়ের পর নিবন্ধন নিশ্চিত করবে।"
+                    : "Complete payment before submitting the registration form. The organizing team will confirm registration after verifying your payment information."}
+                </p>
                 <a
                   href={REGISTRATION_URL}
                   target="_blank"
@@ -658,8 +696,8 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
                         ? "আর্লি বার্ড নিবন্ধনের শেষ তারিখ"
                         : "Early bird registration deadline",
                       lang === "bn"
-                        ? "১৫ নভেম্বর ২০২৬, রবিবার"
-                        : "Sunday, 15 November 2026",
+                        ? "১৮ নভেম্বর ২০২৬, বুধবার"
+                        : "Wednesday, 18 November 2026",
                     ],
                     [
                       lang === "bn"

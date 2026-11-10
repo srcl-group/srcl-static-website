@@ -55,7 +55,7 @@ export const MODULES = [
       "Prepare a professional study area map for academic research, technical reports, and project presentations.",
   },
   {
-    title: "Practical Assessment & Project-Based Learning",
+    title: "Practical Assessment & Project-Based Learning Day",
     date: "26 December 2026",
     lessons: [
       "GIS-based site suitability analysis and its applications",
@@ -63,11 +63,12 @@ export const MODULES = [
       "Prepare and process vector and raster datasets",
       "Reclassify raster layers using suitability criteria",
       "Apply weighted overlay for multi-criteria spatial analysis",
-      "Identify suitable locations and interpret the final suitability map",
+      "Identify suitable locations for hospital establishment",
+      "Prepare and interpret the final suitability map",
       "Present findings, join technical discussions, and receive facilitator feedback",
     ],
     practical:
-      "Complete a GIS-based suitability analysis, prepare a final map, and present findings for evaluation and technical feedback.",
+      "Complete a GIS-based hospital site suitability analysis, prepare a final map, and present findings for evaluation and technical feedback.",
   },
 ];
 
@@ -121,10 +122,10 @@ export const GIS_TRAINING_COPY = {
     videos: "Live online sessions via Zoom",
     certificate: "Practical assessment and facilitator feedback",
     footer:
-      "Each module includes a practical session. The final session brings these skills together in a GIS-based site suitability project.",
+      "Each module includes a practical session. The final session brings these skills together in a GIS-based hospital site suitability project.",
     aboutTitle: "About this course",
     aboutBody:
-      "Organized by Professionals Training Institute (PTI), a training wing of Sustainable Research & Consultancy Limited (SRCL), this programme builds foundational knowledge and practical experience in GIS and remote sensing for research, environmental assessment, infrastructure planning, and development projects. The course combines theory, instructor-led demonstrations, hands-on exercises, and project-based learning using ArcGIS (ArcMap).",
+      "Organized by Professionals Training Institute (PTI), a training wing of Sustainable Research & Consultancy Limited (SRCL), this programme builds foundational knowledge and practical experience in GIS and remote sensing for research, environmental assessment, infrastructure planning, and development projects. The course combines theory, instructor-led demonstrations, hands-on exercises, and project-based learning using ArcGIS (ArcMap), concluding with a raster-based project to identify suitable locations for hospital establishment.",
     outcomesTitle: "What you’ll learn",
     outcomes: [
       "Understand fundamental GIS and remote sensing concepts and applications.",
@@ -164,10 +165,10 @@ export const GIS_TRAINING_COPY = {
     videos: "Zoom-এর মাধ্যমে সরাসরি অনলাইন সেশন",
     certificate: "ব্যবহারিক মূল্যায়ন ও প্রশিক্ষকের পরামর্শ",
     footer:
-      "প্রতিটি মডিউলে ব্যবহারিক অনুশীলন রয়েছে। শেষ সেশনে জিআইএসভিত্তিক স্থান উপযুক্ততা মূল্যায়ন প্রকল্পে অর্জিত দক্ষতা প্রয়োগ করা হবে।",
+      "প্রতিটি মডিউলে ব্যবহারিক অনুশীলন রয়েছে। শেষ সেশনে হাসপাতাল স্থাপনের উপযুক্ত স্থান নির্ধারণের জিআইএসভিত্তিক প্রকল্পে অর্জিত দক্ষতা প্রয়োগ করা হবে।",
     aboutTitle: "এই কোর্স সম্পর্কে",
     aboutBody:
-      "সাসটেইনেবল রিসার্চ অ্যান্ড কনসালট্যান্সি লিমিটেড (SRCL)-এর প্রশিক্ষণ শাখা Professionals Training Institute (PTI) আয়োজিত এই কর্মসূচিতে গবেষণা, পরিবেশ মূল্যায়ন, অবকাঠামো পরিকল্পনা ও উন্নয়ন প্রকল্পে জিআইএস এবং রিমোট সেন্সিংয়ের ভিত্তি ও ব্যবহারিক প্রয়োগ শেখানো হবে। ArcGIS (ArcMap) ব্যবহার করে তত্ত্ব, প্রশিক্ষকের প্রদর্শনী, হাতে-কলমে অনুশীলন এবং প্রকল্পভিত্তিক শেখার সমন্বয়ে কোর্সটি পরিচালিত হবে।",
+      "সাসটেইনেবল রিসার্চ অ্যান্ড কনসালট্যান্সি লিমিটেড (SRCL)-এর প্রশিক্ষণ শাখা Professionals Training Institute (PTI) আয়োজিত এই কর্মসূচিতে গবেষণা, পরিবেশ মূল্যায়ন, অবকাঠামো পরিকল্পনা ও উন্নয়ন প্রকল্পে জিআইএস এবং রিমোট সেন্সিংয়ের ভিত্তি ও ব্যবহারিক প্রয়োগ শেখানো হবে। ArcGIS (ArcMap) ব্যবহার করে তত্ত্ব, প্রশিক্ষকের প্রদর্শনী, হাতে-কলমে অনুশীলন এবং প্রকল্পভিত্তিক শেখার সমন্বয়ে কোর্সটি পরিচালিত হবে। কোর্সের শেষে রাস্টার বিশ্লেষণের মাধ্যমে হাসপাতাল স্থাপনের উপযুক্ত স্থান নির্ধারণের একটি ব্যবহারিক প্রকল্প সম্পন্ন করা হবে।",
     outcomesTitle: "যা শিখবেন",
     outcomes: [
       "জিআইএস ও রিমোট সেন্সিংয়ের মূল ধারণা ও প্রয়োগ বুঝতে পারবেন।",
