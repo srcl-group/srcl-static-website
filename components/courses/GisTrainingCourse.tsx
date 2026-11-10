@@ -23,6 +23,7 @@ import {
 } from "@/lib/courses/gis-training";
 import { CourseCountdown } from "./CourseCountdown";
 import { FacilitatorPortrait } from "./FacilitatorPortrait";
+import { PreviousTrainingGallery } from "./PreviousTrainingGallery";
 import { Container } from "@/components/ui/Container";
 import type { Locale } from "@/lib/i18n";
 
@@ -304,6 +305,9 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
                     lang === "bn"
                       ? "প্রশিক্ষকের মূল্যায়ন ও পরামর্শ"
                       : "Assessment and facilitator feedback",
+                    lang === "bn"
+                      ? "PTI–SRCL থেকে কোর্স সমাপ্তির সনদ"
+                      : "Certificate of Completion from PTI–SRCL",
                   ].map((item) => (
                     <li key={item} className="flex items-start gap-2">
                       <Check
@@ -333,6 +337,10 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
               {[
                 ["curriculum", c.content],
                 ["about", c.aboutTitle],
+                [
+                  "previous-training",
+                  lang === "bn" ? "পূর্ববর্তী প্রশিক্ষণ" : "Previous sessions",
+                ],
                 ["facilitators", lang === "bn" ? "প্রশিক্ষক" : "Facilitators"],
                 ["schedule", lang === "bn" ? "সময়সূচি" : "Schedule"],
                 ["fees", lang === "bn" ? "ফি" : "Fees"],
@@ -481,6 +489,26 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
                   : "Established in 2015, SRCL provides multidisciplinary research, consultancy, environmental and social assessments, infrastructure planning, GIS, remote sensing, and geospatial survey services in Bangladesh. Its training wing, PTI, connects academic knowledge with industry requirements through practical, application-oriented training that draws on SRCL’s technical expertise and project experience."}
               </p>
             </section>
+            <section
+              id="previous-training"
+              aria-labelledby="previous-training-title"
+              className="mt-12 scroll-mt-32 border-t border-slate-200 pt-10 sm:mt-16 sm:pt-12"
+            >
+              <h2
+                id="previous-training-title"
+                className="text-2xl font-semibold tracking-tight sm:text-3xl"
+              >
+                {lang === "bn"
+                  ? "পূর্ববর্তী প্রশিক্ষণ সেশন"
+                  : "Previous Training Sessions"}
+              </h2>
+              <p className="mt-3 text-sm leading-7 text-slate-500">
+                {lang === "bn"
+                  ? "প্রশিক্ষকের দিকনির্দেশনা ও ব্যবহারিক অনুশীলনে জিআইএস শেখার কিছু মুহূর্ত।"
+                  : "A look at hands-on GIS learning through practical exercises and instructor-led demonstrations."}
+              </p>
+              <PreviousTrainingGallery lang={lang} />
+            </section>
             <div className={styles.details}>
               <div id="facilitators" className="scroll-mt-32">
                 <h2 className="text-2xl font-semibold tracking-tight">
@@ -490,7 +518,7 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
                   {FACILITATORS.map((facilitator) => (
                     <article
                       key={facilitator.name}
-                      className="rounded-[16px] border border-slate-200 bg-white p-6"
+                      className="relative flex flex-col overflow-hidden rounded-[20px] border border-primary/15 bg-linear-to-b from-[#f7faf4] to-white p-6 transition-[border-color,box-shadow] hover:border-primary/30 hover:shadow-[0_12px_32px_-20px_rgba(32,58,20,0.3)]"
                     >
                       {facilitator.image ? (
                         <FacilitatorPortrait
@@ -509,16 +537,18 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
                             .join("")}
                         </span>
                       )}
-                      <h3 className="font-semibold">{facilitator.name}</h3>
-                      <p className="mt-1 text-sm text-slate-500">
+                      <h3 className="text-lg font-semibold leading-6 tracking-tight">
+                        {facilitator.name}
+                      </h3>
+                      <p className="mt-2 text-xs leading-5 text-slate-500 sm:min-h-10">
                         {facilitator.qualification}
                       </p>
                       {facilitator.role && (
-                        <p className="mt-2 text-sm font-medium text-secondary">
+                        <p className="mt-3 self-start rounded-[8px] border border-primary/10 bg-primary/5 px-3 py-1.5 text-xs font-semibold leading-5 text-secondary">
                           {facilitator.role}
                         </p>
                       )}
-                      <p className="mt-2 text-sm leading-6 text-slate-600">
+                      <p className="mt-5 border-t border-primary/10 pt-4 text-sm leading-7 text-slate-600">
                         {facilitator.experience}
                       </p>
                     </article>
@@ -782,8 +812,8 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
                 </h2>
                 <p className="mt-3 text-sm leading-7 text-slate-600">
                   {lang === "bn"
-                    ? "মডিউল, নিবন্ধন ও পেমেন্ট সম্পর্কে জানতে PTI / SRCL-এর সঙ্গে যোগাযোগ করুন।"
-                    : "Contact PTI / SRCL for module details, registration, and payment guidance."}
+                    ? "নিবন্ধন সহায়তা ও পেমেন্ট নির্দেশনার জন্য SRCL-এর সঙ্গে যোগাযোগ করুন।"
+                    : "Contact SRCL for registration assistance and payment guidance."}
                 </p>
                 <p className="mt-3 break-all text-sm">
                   <a
