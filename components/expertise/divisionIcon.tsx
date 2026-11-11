@@ -17,7 +17,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
-const ICONS: Record<string, LucideIcon> = {
+export const DIVISION_ICONS: Record<string, LucideIcon> = {
   Droplets,
   Waves,
   CloudSun,
@@ -37,5 +37,5 @@ const ICONS: Record<string, LucideIcon> = {
 
 /** Resolve a division icon key to a lucide icon component. */
 export function divisionIcon(key: string): LucideIcon {
-  return ICONS[key] ?? Leaf;
+  return DIVISION_ICONS[key] ?? Leaf;
 }

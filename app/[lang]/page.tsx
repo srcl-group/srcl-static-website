@@ -94,8 +94,6 @@ export default async function HomePage({ params }: PageProps) {
           stats={stats}
           metricLabel={dict.authority.metricLabel}
         />
-        <RooftopSolarSection lang={lang} />
-        <RecentFlagshipProjects lang={lang} />
         <WhoWeAre
           headline={dict.whoWeAre.headline}
           lead={dict.whoWeAre.lead}
@@ -114,6 +112,8 @@ export default async function HomePage({ params }: PageProps) {
           services={services}
           lang={lang}
         />
+        <RooftopSolarSection lang={lang} />
+        <RecentFlagshipProjects lang={lang} />
         <ImpactInitiatives
           eyebrow={dict.impactInitiatives.eyebrow}
           headline={dict.impactInitiatives.headline}

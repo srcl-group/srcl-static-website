@@ -61,9 +61,7 @@ export function RecentFlagshipProjects({ lang }: { lang: Locale }) {
           <SectionHeader
             title={
               <span id="flagship-projects-heading">
-                {isBn
-                  ? "আমাদের সাম্প্রতিক উল্লেখযোগ্য প্রকল্পসমূহ"
-                  : "Our Recent Flagship Projects"}
+                {isBn ? "উল্লেখযোগ্য প্রকল্পসমূহ" : "Featured Projects"}
               </span>
             }
             action={{

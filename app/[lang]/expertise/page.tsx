@@ -163,7 +163,7 @@ export default async function ExpertisePage({ params }: PageProps) {
           />
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {DIVISIONS.map((d) => (
-              <DivisionCard key={d.slug} division={d} />
+              <DivisionCard key={d.slug} division={d} lang={lang} />
             ))}
           </div>
           <p className="font-body-sm text-on-surface-variant/70 mt-8">

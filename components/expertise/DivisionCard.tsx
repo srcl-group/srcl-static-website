@@ -1,12 +1,19 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowUpRight } from "lucide-react";
-import { divisionIcon } from "./divisionIcon";
+import { ArrowUpRight, Leaf } from "lucide-react";
+import { DIVISION_ICONS } from "./divisionIcon";
 import type { Division } from "@/lib/divisions";
+import type { Locale } from "@/lib/i18n";
 
 /** Hub card. Flagship divisions link to their page; others are static. */
-export function DivisionCard({ division }: { division: Division }) {
-  const Icon = divisionIcon(division.icon);
+export function DivisionCard({
+  division,
+  lang,
+}: {
+  division: Division;
+  lang: Locale;
+}) {
+  const Icon = DIVISION_ICONS[division.icon] ?? Leaf;
 
   const inner = (
     <>
@@ -24,7 +31,10 @@ export function DivisionCard({ division }: { division: Division }) {
             aria-hidden
             className="absolute inset-0 bg-gradient-to-t from-black/35 to-transparent"
           />
-          <Icon className="absolute left-5 top-5 size-7 text-white drop-shadow" aria-hidden />
+          <Icon
+            className="absolute left-5 top-5 size-7 text-white drop-shadow"
+            aria-hidden
+          />
         </div>
       )}
       <div className="flex grow flex-col p-7">
@@ -54,7 +64,7 @@ export function DivisionCard({ division }: { division: Division }) {
   if (division.flagship) {
     return (
       <Link
-        href={`/expertise/${division.slug}`}
+        href={`/${lang}/expertise/${division.slug}`}
         className={`${cls} hover:shadow-[0_18px_36px_-22px_rgba(28,42,30,0.45)]`}
       >
         {inner}

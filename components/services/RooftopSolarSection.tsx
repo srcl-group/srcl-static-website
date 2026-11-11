@@ -41,15 +41,15 @@ export function RooftopSolarSection({ lang }: { lang: Locale }) {
               {c.headline}
             </h3>
             <p className="font-body-lg mt-5 max-w-2xl text-pretty text-on-surface-variant">
-              {c.lead}
+              {c.sectionLead}
             </p>
             <ul className="mt-8 grid gap-4">
-              {c.services.slice(0, 3).map((service) => (
+              {c.highlights.map((highlight) => (
                 <li
-                  key={service.title}
+                  key={highlight}
                   className="font-data-label border-l-2 border-primary pl-3 text-on-surface"
                 >
-                  {service.title}
+                  {highlight}
                 </li>
               ))}
             </ul>

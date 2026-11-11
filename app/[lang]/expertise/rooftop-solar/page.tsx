@@ -125,7 +125,7 @@ export default async function RooftopSolarPage({ params }: PageProps) {
               {c.nextText}
             </p>
             <Cta href={`/${lang}/contact`} className="mt-7 rounded-[10px]">
-              {c.contact}
+              {c.assessmentCta}
               <ArrowRight className="size-4" aria-hidden />
             </Cta>
           </div>
