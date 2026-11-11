@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { RooftopSolarSection } from "@/components/services/RooftopSolarSection";
 import Image from "next/image";
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
+import { HEALTH_SECTOR, HEALTH_PROJECT_IMAGE } from "@/lib/health-sector";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { SERVICES } from "@/lib/content";
 import { SERVICES_BN } from "@/lib/content-bn";
@@ -39,6 +42,7 @@ export default async function ExpertisePage({ params }: PageProps) {
   const dict = await getDictionary(lang);
   const p = dict.pages.expertise;
   const services = lang === "bn" ? SERVICES_BN : SERVICES;
+  const health = HEALTH_SECTOR[lang];
 
   const serviceListJsonLd = JSON.stringify({
     "@context": "https://schema.org",
@@ -93,6 +97,32 @@ export default async function ExpertisePage({ params }: PageProps) {
             }
           />
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <Link
+              href={`/${lang}/expertise/health-sector-engineering`}
+              className="group flex flex-col overflow-hidden rounded-[18px] border border-outline-variant/60 bg-surface-container-lowest transition-shadow hover:shadow-lg"
+            >
+              <div className="relative aspect-[16/10] overflow-hidden bg-surface-container-low">
+                <Image
+                  src={HEALTH_PROJECT_IMAGE}
+                  alt={health.imageAlt}
+                  fill
+                  sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw"
+                  className="object-contain"
+                />
+              </div>
+              <div className="p-6">
+                <h3 className="font-title-lg text-on-surface group-hover:text-primary">
+                  {health.title}
+                </h3>
+                <p className="font-body-md mt-3 text-on-surface-variant">
+                  {health.lead}
+                </p>
+                <span className="font-label-caps mt-5 inline-flex items-center gap-2 text-primary">
+                  {lang === "bn" ? "আমাদের সেবা দেখুন" : "Explore our services"}
+                  <ArrowUpRight className="size-4" aria-hidden />
+                </span>
+              </div>
+            </Link>
             {services.map((service) => (
               <article
                 key={service.title}

@@ -66,6 +66,14 @@ export default async function LangLayout({
       columnTitle: dict.pages.expertise.flagshipTitle,
       children: [
         {
+          label:
+            lang === "bn"
+              ? "স্বাস্থ্য খাত প্রকৌশল"
+              : "Health Sector Engineering",
+          href: `/${lang}/expertise/health-sector-engineering`,
+          icon: "Building2",
+        },
+        {
           label: lang === "bn" ? "রুফটপ সোলার" : "Rooftop Solar",
           href: `/${lang}/expertise/rooftop-solar`,
           icon: "Zap",

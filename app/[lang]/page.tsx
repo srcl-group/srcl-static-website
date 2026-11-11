@@ -11,6 +11,7 @@ import { SisterConcerns } from "@/components/sisters/SisterConcerns";
 import { FeatureCards } from "@/components/site/FeatureCards";
 import { QuickLinks } from "@/components/site/QuickLinks";
 import { AuthorityBand } from "@/components/partners/AuthorityBand";
+import { RecentFlagshipProjects } from "@/components/projects/RecentFlagshipProjects";
 import { ProjectProof } from "@/components/projects/ProjectProof";
 import { ImpactInitiatives } from "@/components/impact/ImpactInitiatives";
 import { StructuredData } from "@/components/seo/StructuredData";
@@ -46,7 +47,12 @@ export default async function HomePage({ params }: PageProps) {
 
   const dict = await getDictionary(lang);
   const isBn = lang === "bn";
-  const services = isBn ? SERVICES_BN : SERVICES;
+  const allServices = isBn ? SERVICES_BN : SERVICES;
+  const services = [
+    ...allServices.slice(1, 2),
+    ...allServices.slice(0, 1),
+    ...allServices.slice(2),
+  ];
   const stats = isBn ? STATS_BN : STATS;
   const disciplines = isBn ? DISCIPLINES_BN : DISCIPLINES;
 
@@ -88,6 +94,8 @@ export default async function HomePage({ params }: PageProps) {
           stats={stats}
           metricLabel={dict.authority.metricLabel}
         />
+        <RooftopSolarSection lang={lang} />
+        <RecentFlagshipProjects lang={lang} />
         <WhoWeAre
           headline={dict.whoWeAre.headline}
           lead={dict.whoWeAre.lead}
@@ -106,7 +114,6 @@ export default async function HomePage({ params }: PageProps) {
           services={services}
           lang={lang}
         />
-        <RooftopSolarSection lang={lang} />
         <ImpactInitiatives
           eyebrow={dict.impactInitiatives.eyebrow}
           headline={dict.impactInitiatives.headline}

@@ -32,7 +32,7 @@ export function ProjectGallery({ images, title }: ProjectGalleryProps) {
           fill
           sizes="(max-width: 1600px) 100vw, 1520px"
           priority
-          className="object-cover object-top"
+          className={images[0].fit === "contain" ? "object-contain" : "object-cover object-top"}
         />
       </div>
     );
@@ -60,7 +60,7 @@ export function ProjectGallery({ images, title }: ProjectGalleryProps) {
             fill
             sizes="(max-width: 1600px) 100vw, 1520px"
             priority={index === 0}
-            className="object-cover object-top"
+            className={images[index].fit === "contain" ? "object-contain" : "object-cover object-top"}
           />
         </motion.div>
       </AnimatePresence>

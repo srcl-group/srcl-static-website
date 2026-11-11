@@ -13,6 +13,7 @@ export type ProjectStatus = "ongoing" | "completed";
 export interface ProjectImage {
   src: string;
   alt: string;
+  fit?: "cover" | "contain";
 }
 
 export interface Project {
@@ -1211,14 +1212,30 @@ export const PROJECTS: readonly Project[] = [
   },
   {
     slug: "narsingdi-medical-college-hospital",
-    title: "Feasibility Study for Establishment of Narsingdi Medical College and Hospital",
+    title: "Narsingdi Medical College",
     client: "Ministry of Health and Family Welfare",
     location: "Narsingdi",
     status: "ongoing",
-    summary: "Feasibility study for a modern medical college and hospital in Narsingdi to expand medical education and tertiary healthcare.",
+    summary: "Design and feasibility study for Narsingdi Medical College to support medical education and academic infrastructure.",
     description:
-      "The project involves a feasibility study for establishing a modern medical college and hospital in Narsingdi. The study assesses site suitability, healthcare and academic requirements, accessibility, infrastructure, utility services, environmental and social conditions, disaster risks and preliminary costs. It will provide technical recommendations for developing an integrated, safe, accessible and sustainable medical education and tertiary healthcare facility.",
-    images: images("narsingdi-medical-college-hospital", 1),
+      "The project involves design and feasibility studies for establishing Narsingdi Medical College. The study assesses site suitability, academic requirements, accessibility, infrastructure, utility services, environmental and social conditions, disaster risks and preliminary costs. It will provide technical recommendations for developing an integrated, safe, accessible and sustainable medical education facility.",
+    images: [
+      {
+        src: "/assets/projects/narsingdi-medical-college-hospital/academic-building-front.webp",
+        alt: "Front design visualization of the Narsingdi Medical College academic building.",
+        fit: "contain",
+      },
+      {
+        src: "/assets/projects/narsingdi-medical-college-hospital/academic-building-aerial.webp",
+        alt: "Elevated front design visualization of the Narsingdi Medical College academic building and campus grounds.",
+        fit: "contain",
+      },
+      {
+        src: "/assets/projects/narsingdi-medical-college-hospital/academic-building-right.webp",
+        alt: "Right-side design visualization of the Narsingdi Medical College academic building.",
+        fit: "contain",
+      },
+    ],
     theme: "infrastructure",
     districts: ["narsingdi"],
   },

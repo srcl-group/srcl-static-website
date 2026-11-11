@@ -29,6 +29,11 @@ export function SiteFooter({
 }: SiteFooterProps) {
   const expertiseLinks = [
     {
+      label:
+        lang === "bn" ? "স্বাস্থ্য খাত প্রকৌশল" : "Health Sector Engineering",
+      href: `/${lang}/expertise/health-sector-engineering`,
+    },
+    {
       label: lang === "bn" ? "রুফটপ সোলার" : "Rooftop Solar",
       href: `/${lang}/expertise/rooftop-solar`,
     },
