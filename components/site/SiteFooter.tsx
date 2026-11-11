@@ -28,7 +28,14 @@ export function SiteFooter({
   allDivisionsLabel,
 }: SiteFooterProps) {
   const expertiseLinks = [
-    ...FLAGSHIP_DIVISIONS.map((d) => ({ label: d.name, href: `/${lang}/expertise/${d.slug}` })),
+    {
+      label: lang === "bn" ? "রুফটপ সোলার" : "Rooftop Solar",
+      href: `/${lang}/expertise/rooftop-solar`,
+    },
+    ...FLAGSHIP_DIVISIONS.map((d) => ({
+      label: d.name,
+      href: `/${lang}/expertise/${d.slug}`,
+    })),
     { label: allDivisionsLabel, href: `/${lang}/expertise` },
   ];
 
@@ -37,7 +44,6 @@ export function SiteFooter({
       <Container>
         {/* Main grid: wide brand column + 4 link columns */}
         <div className="grid gap-x-10 gap-y-14 py-20 md:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1fr_1fr]">
-
           {/* Brand column */}
           <div className="flex flex-col gap-8">
             <Link
@@ -68,7 +74,9 @@ export function SiteFooter({
               className="group inline-flex items-center gap-1.5 font-body-sm text-primary-fixed-dim hover:text-primary-fixed transition-colors w-fit"
             >
               {CONTACT.email}
-              <span className="opacity-50 group-hover:opacity-100 transition-opacity">↗</span>
+              <span className="opacity-50 group-hover:opacity-100 transition-opacity">
+                ↗
+              </span>
             </a>
 
             <p className="font-data-label text-inverse-on-surface/35 text-[11px]">
@@ -81,7 +89,10 @@ export function SiteFooter({
           <FooterCol title={impactLabel} items={impactLinks} />
           <FooterCol
             title={sistersLabel}
-            items={SISTERS.map((s) => ({ label: s.name, href: `/${lang}#sisters` }))}
+            items={SISTERS.map((s) => ({
+              label: s.name,
+              href: `/${lang}#sisters`,
+            }))}
           />
         </div>
 
@@ -89,7 +100,10 @@ export function SiteFooter({
         <div className="flex flex-col gap-3 border-t border-inverse-on-surface/10 py-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="font-data-label text-inverse-on-surface/35">
             {copyright}
-            <span className="text-inverse-on-surface/20" aria-hidden> · </span>
+            <span className="text-inverse-on-surface/20" aria-hidden>
+              {" "}
+              ·{" "}
+            </span>
             <a
               href="https://mollahsit.com"
               target="_blank"
@@ -115,7 +129,9 @@ export function SiteFooter({
             >
               {CONTACT.email}
             </a>
-            <span className="text-inverse-on-surface/20" aria-hidden>·</span>
+            <span className="text-inverse-on-surface/20" aria-hidden>
+              ·
+            </span>
             <a
               href={`tel:${CONTACT.phone.replace(/\s/g, "")}`}
               className="hover:text-inverse-on-surface/80 transition-colors"

@@ -69,7 +69,7 @@ export const dict: Dict = {
   },
   highlights: {
     eyebrow: "আমাদের ক্ষেত্রসমূহ",
-    cta: "সকল ১৪টি বিভাগ দেখুন",
+    cta: "সকল সেবা দেখুন",
     prevLabel: "পূর্ববর্তী ক্ষেত্র",
     nextLabel: "পরবর্তী ক্ষেত্র",
   },

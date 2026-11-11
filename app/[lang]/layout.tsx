@@ -14,7 +14,10 @@ export function generateStaticParams() {
   return LOCALES.map((lang) => ({ lang }));
 }
 
-export default async function LangLayout({ children, params }: LangLayoutProps) {
+export default async function LangLayout({
+  children,
+  params,
+}: LangLayoutProps) {
   const { lang } = await params;
 
   if (!isValidLocale(lang)) notFound();
@@ -36,9 +39,18 @@ export default async function LangLayout({ children, params }: LangLayoutProps) 
   // Impact sub-pages surfaced in the footer for deeper internal linking.
   const footerImpactLinks = [
     { label: dict.nav.plantScholar, href: `/${lang}/impact/plant-scholar` },
-    { label: dict.nav.youthSustainabilityChallenge, href: `/${lang}/impact/youth-sustainability-challenge` },
-    { label: dict.nav.programsEngagement, href: `/${lang}/impact/programs-engagement` },
-    { label: dict.nav.csrEsgPartnership, href: `/${lang}/impact/csr-esg-partnership` },
+    {
+      label: dict.nav.youthSustainabilityChallenge,
+      href: `/${lang}/impact/youth-sustainability-challenge`,
+    },
+    {
+      label: dict.nav.programsEngagement,
+      href: `/${lang}/impact/programs-engagement`,
+    },
+    {
+      label: dict.nav.csrEsgPartnership,
+      href: `/${lang}/impact/csr-esg-partnership`,
+    },
     { label: dict.nav.mediaEvents, href: `/${lang}/impact/media-events` },
     { label: dict.nav.gcard, href: `/${lang}/g-card` },
     { label: dict.nav.carbon, href: `/${lang}/carbon-calculation` },
@@ -52,17 +64,25 @@ export default async function LangLayout({ children, params }: LangLayoutProps) 
       label: dict.nav.expertise,
       href: `/${lang}/expertise`,
       columnTitle: dict.pages.expertise.flagshipTitle,
-      children: FLAGSHIP_DIVISIONS.map((d) => ({
-        label: d.name,
-        href: `/${lang}/expertise/${d.slug}`,
-        icon: d.icon,
-      })),
+      children: [
+        {
+          label: lang === "bn" ? "রুফটপ সোলার" : "Rooftop Solar",
+          href: `/${lang}/expertise/rooftop-solar`,
+          icon: "Zap",
+        },
+        ...FLAGSHIP_DIVISIONS.map((d) => ({
+          label: d.name,
+          href: `/${lang}/expertise/${d.slug}`,
+          icon: d.icon,
+        })),
+      ],
       viewAll: { label: dict.nav.viewAllDivisions, href: `/${lang}/expertise` },
       featured: {
         blurb: dict.megaMenu.featured.expertise.blurb,
         cta: dict.megaMenu.featured.expertise.cta,
         image: "/assets/projects/gis-sufal-forest.jpg",
-        imageAlt: "GIS and remote-sensing forest mapping by SRCL's geoinformatics team.",
+        imageAlt:
+          "GIS and remote-sensing forest mapping by SRCL's geoinformatics team.",
       },
     },
     {
@@ -70,8 +90,14 @@ export default async function LangLayout({ children, params }: LangLayoutProps) 
       href: `/${lang}/projects`,
       children: [
         { label: dict.nav.allProjects, href: `/${lang}/projects` },
-        { label: dict.pages.projects.ongoingLabel, href: `/${lang}/projects#ongoing` },
-        { label: dict.pages.projects.completedLabel, href: `/${lang}/projects#completed` },
+        {
+          label: dict.pages.projects.ongoingLabel,
+          href: `/${lang}/projects#ongoing`,
+        },
+        {
+          label: dict.pages.projects.completedLabel,
+          href: `/${lang}/projects#completed`,
+        },
       ],
       featured: {
         blurb: dict.megaMenu.featured.projects.blurb,
@@ -85,9 +111,18 @@ export default async function LangLayout({ children, params }: LangLayoutProps) 
       href: `/${lang}/impact`,
       children: [
         { label: dict.nav.plantScholar, href: `/${lang}/impact/plant-scholar` },
-        { label: dict.nav.youthSustainabilityChallenge, href: `/${lang}/impact/youth-sustainability-challenge` },
-        { label: dict.nav.programsEngagement, href: `/${lang}/impact/programs-engagement` },
-        { label: dict.nav.csrEsgPartnership, href: `/${lang}/impact/csr-esg-partnership` },
+        {
+          label: dict.nav.youthSustainabilityChallenge,
+          href: `/${lang}/impact/youth-sustainability-challenge`,
+        },
+        {
+          label: dict.nav.programsEngagement,
+          href: `/${lang}/impact/programs-engagement`,
+        },
+        {
+          label: dict.nav.csrEsgPartnership,
+          href: `/${lang}/impact/csr-esg-partnership`,
+        },
         { label: dict.nav.mediaEvents, href: `/${lang}/impact/media-events` },
       ],
       viewAll: { label: dict.nav.viewAllImpact, href: `/${lang}/impact` },
@@ -95,7 +130,8 @@ export default async function LangLayout({ children, params }: LangLayoutProps) 
         blurb: dict.megaMenu.featured.impact.blurb,
         cta: dict.megaMenu.featured.impact.cta,
         image: "/assets/hero/conservation-coxs-bazar.jpg",
-        imageAlt: "SRCL fieldwork at a conservation site, representative of SRCL's Impact programmes.",
+        imageAlt:
+          "SRCL fieldwork at a conservation site, representative of SRCL's Impact programmes.",
       },
     },
     {
@@ -106,7 +142,10 @@ export default async function LangLayout({ children, params }: LangLayoutProps) 
         { label: dict.nav.courses, href: `/${lang}/resources/courses` },
         { label: dict.nav.carbon, href: `/${lang}/carbon-calculation` },
         { label: dict.nav.gcard, href: `/${lang}/g-card` },
-        { label: dict.nav.researchPublication, href: `/${lang}/resources/research-publication` },
+        {
+          label: dict.nav.researchPublication,
+          href: `/${lang}/resources/research-publication`,
+        },
       ],
       featured: {
         blurb: dict.megaMenu.featured.resources.blurb,
@@ -121,7 +160,10 @@ export default async function LangLayout({ children, params }: LangLayoutProps) 
       children: [
         { label: dict.nav.vacancies, href: `/${lang}/career/vacancies` },
         { label: dict.nav.internship, href: `/${lang}/career/internship` },
-        { label: dict.nav.enumeratorPool, href: `/${lang}/career/enumerator-pool` },
+        {
+          label: dict.nav.enumeratorPool,
+          href: `/${lang}/career/enumerator-pool`,
+        },
         { label: dict.nav.lifeAtSrcl, href: `/${lang}/career/life-at-srcl` },
         { label: dict.nav.howToApply, href: `/${lang}/career/how-to-apply` },
         { label: dict.nav.talentPool, href: `/${lang}/career/talent-pool` },
@@ -130,7 +172,8 @@ export default async function LangLayout({ children, params }: LangLayoutProps) 
         blurb: dict.megaMenu.featured.career.blurb,
         cta: dict.megaMenu.featured.career.cta,
         image: "/assets/hero/iga.jpg",
-        imageAlt: "SRCL income-generating-activity training session in the field.",
+        imageAlt:
+          "SRCL income-generating-activity training session in the field.",
       },
     },
     { label: dict.nav.contact, href: `/${lang}/contact` },

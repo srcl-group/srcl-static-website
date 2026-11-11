@@ -70,7 +70,7 @@ export const dict: Dict = {
   },
   highlights: {
     eyebrow: "Our Core Services",
-    cta: "Explore all 14 divisions",
+    cta: "Explore all services",
     prevLabel: "Previous discipline",
     nextLabel: "Next discipline",
   },

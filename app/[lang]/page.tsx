@@ -3,7 +3,8 @@ import { notFound } from "next/navigation";
 import { Hero } from "@/components/hero/Hero";
 import { ImpactMap } from "@/components/impact/ImpactMap";
 import { WhoWeAre } from "@/components/about/WhoWeAre";
-import { DisciplineZigzag } from "@/components/services/DisciplineZigzag";
+import { RooftopSolarSection } from "@/components/services/RooftopSolarSection";
+import { ServicesSlider } from "@/components/services/ServicesSlider";
 import { ContactBand } from "@/components/contact/ContactBand";
 import { LeadersMessage } from "@/components/about/LeadersMessage";
 import { SisterConcerns } from "@/components/sisters/SisterConcerns";
@@ -49,8 +50,16 @@ export default async function HomePage({ params }: PageProps) {
   const stats = isBn ? STATS_BN : STATS;
   const disciplines = isBn ? DISCIPLINES_BN : DISCIPLINES;
 
-  const featureHrefs = [`/${lang}/carbon-calculation`, `/${lang}/news`, `/${lang}/career`];
-  const quickLinkHrefs = [`/${lang}/impact/csr-esg-partnership`, `/${lang}/g-card`, `/${lang}/resources`];
+  const featureHrefs = [
+    `/${lang}/carbon-calculation`,
+    `/${lang}/news`,
+    `/${lang}/career`,
+  ];
+  const quickLinkHrefs = [
+    `/${lang}/impact/csr-esg-partnership`,
+    `/${lang}/g-card`,
+    `/${lang}/resources`,
+  ];
 
   return (
     <>
@@ -84,13 +93,20 @@ export default async function HomePage({ params }: PageProps) {
           lead={dict.whoWeAre.lead}
           points={dict.whoWeAre.points}
         />
-        <ImpactMap heading={dict.statsMap.heading} stats={stats} lang={lang} map={dict.statsMap.map} />
-        <DisciplineZigzag
+        <ImpactMap
+          heading={dict.statsMap.heading}
+          stats={stats}
+          lang={lang}
+          map={dict.statsMap.map}
+        />
+        <ServicesSlider
           eyebrow={dict.highlights.eyebrow}
           cta={dict.highlights.cta}
-          expertiseHref={`/${lang}/expertise`}
+          expertiseHref={`/${lang}/expertise#services`}
           services={services}
+          lang={lang}
         />
+        <RooftopSolarSection lang={lang} />
         <ImpactInitiatives
           eyebrow={dict.impactInitiatives.eyebrow}
           headline={dict.impactInitiatives.headline}

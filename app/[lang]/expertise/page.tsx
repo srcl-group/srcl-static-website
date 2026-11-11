@@ -1,4 +1,9 @@
 import type { Metadata } from "next";
+import { RooftopSolarSection } from "@/components/services/RooftopSolarSection";
+import Image from "next/image";
+import { SectionHeader } from "@/components/ui/SectionHeader";
+import { SERVICES } from "@/lib/content";
+import { SERVICES_BN } from "@/lib/content-bn";
 import { Container } from "@/components/ui/Container";
 import { PageHero } from "@/components/layout/PageHero";
 import { DivisionCard } from "@/components/expertise/DivisionCard";
@@ -15,7 +20,9 @@ export function generateStaticParams() {
   return LOCALES.map((lang) => ({ lang }));
 }
 
-export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+export async function generateMetadata({
+  params,
+}: PageProps): Promise<Metadata> {
   const { lang } = await params;
   return pageMeta({
     title: "Expertise",
@@ -31,6 +38,7 @@ export default async function ExpertisePage({ params }: PageProps) {
 
   const dict = await getDictionary(lang);
   const p = dict.pages.expertise;
+  const services = lang === "bn" ? SERVICES_BN : SERVICES;
 
   const serviceListJsonLd = JSON.stringify({
     "@context": "https://schema.org",
@@ -43,9 +51,14 @@ export default async function ExpertisePage({ params }: PageProps) {
         "@type": "Service",
         name: d.name,
         description: d.blurb,
-        provider: { "@type": "Organization", name: "Sustainable Research and Consultancy Ltd." },
+        provider: {
+          "@type": "Organization",
+          name: "Sustainable Research and Consultancy Ltd.",
+        },
         areaServed: "Bangladesh",
-        ...(d.flagship ? { url: `${SITE_URL}/${lang}/expertise/${d.slug}` } : {}),
+        ...(d.flagship
+          ? { url: `${SITE_URL}/${lang}/expertise/${d.slug}` }
+          : {}),
       },
     })),
   }).replace(/</g, "\\u003c");
@@ -59,21 +72,81 @@ export default async function ExpertisePage({ params }: PageProps) {
         crumbs={[{ label: lang === "bn" ? "বিশেষজ্ঞতা" : "Expertise" }]}
       />
 
-      <section className="py-section">
+      <RooftopSolarSection lang={lang} />
+
+      <section
+        id="services"
+        aria-labelledby="expertise-services-title"
+        className="py-section scroll-mt-28"
+      >
         <Container>
+          <SectionHeader
+            title={
+              <span id="expertise-services-title">
+                {lang === "bn" ? "আমাদের সেবাসমূহ" : "Our Services"}
+              </span>
+            }
+            dek={
+              lang === "bn"
+                ? "পরিকল্পনা ও মূল্যায়ন থেকে জরিপ, প্রকৌশল এবং প্রশিক্ষণ—আমাদের সম্পূর্ণ সেবা তালিকা দেখুন।"
+                : "Explore our full range of services, from planning and assessments to surveys, engineering, and training."
+            }
+          />
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {services.map((service) => (
+              <article
+                key={service.title}
+                className="flex flex-col overflow-hidden rounded-[18px] border border-outline-variant/60 bg-surface-container-lowest"
+              >
+                {service.image && (
+                  <div className="relative aspect-[16/10] overflow-hidden">
+                    <Image
+                      src={service.image}
+                      alt={service.imageAlt ?? service.title}
+                      fill
+                      sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw"
+                      className="object-cover"
+                    />
+                  </div>
+                )}
+                <div className="p-6">
+                  <h3 className="font-title-lg text-on-surface">
+                    {service.title}
+                  </h3>
+                  <p className="font-body-md mt-3 text-on-surface-variant">
+                    {service.blurb}
+                  </p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </Container>
+      </section>
+
+      <section className="pb-section">
+        <Container>
+          <SectionHeader
+            title={
+              lang === "bn" ? "বিশেষজ্ঞ বিভাগসমূহ" : "Specialist Divisions"
+            }
+            className="mb-10"
+          />
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {DIVISIONS.map((d) => (
               <DivisionCard key={d.slug} division={d} />
             ))}
           </div>
           <p className="font-body-sm text-on-surface-variant/70 mt-8">
-            {FLAGSHIP_DIVISIONS.length} flagship divisions have detailed pages. The rest support
-            every engagement behind the scenes.
+            {FLAGSHIP_DIVISIONS.length} flagship divisions have detailed pages.
+            The rest support every engagement behind the scenes.
           </p>
         </Container>
       </section>
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serviceListJsonLd }} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: serviceListJsonLd }}
+      />
     </main>
   );
 }

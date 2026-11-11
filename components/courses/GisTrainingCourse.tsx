@@ -32,7 +32,7 @@ export function GisTrainingCourse({ lang }: { lang: Locale }) {
 
   return (
     <main id="main" className={`${styles.page} flex-1 bg-white text-slate-900`}>
-      <Container className="pb-16 pt-9 sm:pb-24 sm:pt-12">
+      <Container className="mt-6 pb-16 pt-9 sm:mt-0 sm:pb-24 sm:pt-12">
         <nav
           aria-label={lang === "bn" ? "ব্রেডক্রাম্ব" : "Breadcrumb"}
           className="mb-14 flex min-w-0 items-center gap-2 text-xs font-medium text-slate-500 sm:mb-16 lg:mb-20"

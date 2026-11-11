@@ -1,0 +1,3 @@
+.slider :global(.swiper-slide) {
+  height: auto;
+}
