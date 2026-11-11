@@ -29,6 +29,7 @@ const STATIC_ROUTES: readonly RouteEntry[] = [
     priority: 0.8,
   },
   { path: "/expertise", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/projects/map-view", changeFrequency: "monthly", priority: 0.8 },
   { path: "/projects", changeFrequency: "weekly", priority: 0.8 },
   { path: "/project-gallery", changeFrequency: "monthly", priority: 0.6 },
   { path: "/impact", changeFrequency: "monthly", priority: 0.7 },

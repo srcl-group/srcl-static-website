@@ -99,6 +99,11 @@ export default async function LangLayout({
       children: [
         { label: dict.nav.allProjects, href: `/${lang}/projects` },
         {
+          label: lang === "bn" ? "মানচিত্র" : "Map View",
+          href: `/${lang}/projects/map-view`,
+          icon: "Map",
+        },
+        {
           label: dict.pages.projects.ongoingLabel,
           href: `/${lang}/projects#ongoing`,
         },

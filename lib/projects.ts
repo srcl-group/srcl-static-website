@@ -1286,11 +1286,11 @@ export const PROJECTS: readonly Project[] = [
     title: "Feasibility Study for Establishment of a 1,000-Bed Bangladesh–China Friendship General Hospital",
     client: "Ministry of Health and Family Welfare",
     location: "Nilphamari Sadar, Nilphamari",
-    status: "ongoing",
+    status: "completed",
     summary:
-      "Feasibility study for a modern 1,000-bed general hospital in Nilphamari serving northern Bangladesh.",
+      "Completed feasibility study for a modern 1,000-bed general hospital in Nilphamari serving northern Bangladesh.",
     description:
-      "The project involves a feasibility study for establishing a modern 1,000-bed general hospital in Nilphamari. The study assesses site suitability, healthcare demand, infrastructure requirements, accessibility, utilities, environmental and social conditions, disaster risks and preliminary costs. It will provide technical recommendations for developing a safe, modern, accessible and climate-resilient tertiary healthcare facility in northern Bangladesh.",
+      "The project involved a feasibility study for establishing a modern 1,000-bed general hospital in Nilphamari. The study assessed site suitability, healthcare demand, infrastructure requirements, accessibility, utilities, environmental and social conditions, disaster risks and preliminary costs. It provided technical recommendations for developing a safe, modern, accessible and climate-resilient tertiary healthcare facility in northern Bangladesh.",
     images: images("bangladesh-china-friendship-hospital-nilphamari", 1),
     theme: "infrastructure",
     districts: ["nilfamari"],

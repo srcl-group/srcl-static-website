@@ -18,7 +18,7 @@ const FEATURED_PROJECTS = [
       caption: "Project site visit · Nilphamari",
       alt: "Project team during a site visit for the Bangladesh–China Friendship hospital in Nilphamari",
       summary:
-        "Feasibility study for a modern 1,000-bed general hospital in Nilphamari, covering site suitability, healthcare demand, infrastructure, accessibility, and environmental and social conditions.",
+        "Completed feasibility study for a modern 1,000-bed general hospital in Nilphamari, covering site suitability, healthcare demand, infrastructure, accessibility, and environmental and social conditions.",
     },
     bn: {
       title: "বাংলাদেশ–চীন মৈত্রী ১,০০০ শয্যাবিশিষ্ট জেনারেল হাসপাতাল",
@@ -26,7 +26,7 @@ const FEATURED_PROJECTS = [
       caption: "প্রকল্পের সাইট পরিদর্শন · নীলফামারী",
       alt: "নীলফামারীতে বাংলাদেশ–চীন মৈত্রী হাসপাতাল প্রকল্পের সাইট পরিদর্শনে প্রকল্প দল",
       summary:
-        "নীলফামারীতে আধুনিক ১,০০০ শয্যাবিশিষ্ট জেনারেল হাসপাতালের সম্ভাব্যতা সমীক্ষা। এতে সাইটের উপযুক্ততা, স্বাস্থ্যসেবার চাহিদা, অবকাঠামো, প্রবেশগম্যতা এবং পরিবেশ ও সামাজিক বিষয় পর্যালোচনা করা হচ্ছে।",
+        "নীলফামারীতে আধুনিক ১,০০০ শয্যাবিশিষ্ট জেনারেল হাসপাতালের সম্ভাব্যতা সমীক্ষা। এতে সাইটের উপযুক্ততা, স্বাস্থ্যসেবার চাহিদা, অবকাঠামো, প্রবেশগম্যতা এবং পরিবেশ ও সামাজিক বিষয় পর্যালোচনা করা হয়েছে।",
     },
   },
   {
@@ -72,7 +72,8 @@ export function RecentFlagshipProjects({ lang }: { lang: Locale }) {
         </Reveal>
         <div className="mt-12 grid gap-8 lg:grid-cols-2">
           {FEATURED_PROJECTS.map((item, index) => {
-            if (!getProject(item.slug)) return null;
+            const project = getProject(item.slug);
+            if (!project) return null;
             const c = item[lang];
             return (
               <Reveal
@@ -96,7 +97,18 @@ export function RecentFlagshipProjects({ lang }: { lang: Locale }) {
                   </figcaption>
                 </figure>
                 <div className="flex flex-1 flex-col p-6 sm:p-8">
-                  <p className="font-label-caps text-primary">{c.scope}</p>
+                  <div className="flex flex-wrap items-center justify-between gap-3">
+                    <p className="font-label-caps text-primary">{c.scope}</p>
+                    <span className="font-label-caps rounded-full bg-primary/10 px-3 py-1 text-primary">
+                      {project.status === "completed"
+                        ? isBn
+                          ? "সম্পন্ন"
+                          : "Completed"
+                        : isBn
+                          ? "চলমান"
+                          : "Ongoing"}
+                    </span>
+                  </div>
                   <h3 className="font-headline-md mt-4 text-balance text-on-surface">
                     {c.title}
                   </h3>

@@ -1,4 +1,6 @@
 import { Container } from "@/components/ui/Container";
+import Link from "next/link";
+import { ArrowUpRight, MapPinned } from "lucide-react";
 import { Reveal } from "@/components/ui/Reveal";
 import { GrowthRule } from "@/components/ui/GrowthRule";
 import type { Stat } from "@/lib/content";
@@ -50,6 +52,16 @@ export function ImpactMap({ heading, stats, lang, map }: ImpactMapProps) {
           </Reveal>
         </div>
         <GrowthRule className="mb-10 mt-6 opacity-60" />
+        <div className="mb-6 flex justify-end">
+          <Link
+            href={`/${lang}/projects/map-view/`}
+            className="group inline-flex min-h-12 items-center justify-center gap-3 border border-primary bg-primary px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-secondary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+          >
+            <MapPinned className="size-4" aria-hidden />
+            {lang === "bn" ? "প্রকল্পের মানচিত্র দেখুন" : "Explore Map View"}
+            <ArrowUpRight className="size-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden />
+          </Link>
+        </div>
         <Reveal delay={0.1}>
           <DeferredDistrictMap
             intro={map.intro}
