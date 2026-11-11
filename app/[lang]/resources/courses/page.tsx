@@ -59,7 +59,7 @@ export default async function CoursesPage({ params }: PageProps) {
           </span>
         </nav>
 
-        <header className="relative mt-14 overflow-hidden rounded-[24px] border border-primary/15 bg-[#fbfcf8] sm:mt-16 lg:mt-20">
+        <header className="relative mt-20 overflow-hidden rounded-[24px] border border-primary/15 bg-[#fbfcf8] sm:mt-16 lg:mt-20">
           <div className="grid items-center gap-4 p-6 sm:p-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-8 lg:px-12 lg:py-10">
             <div className="relative z-10">
               <p className="mb-5 flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.2em] text-secondary">

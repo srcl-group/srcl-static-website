@@ -77,22 +77,6 @@ export const GIS_TRAINING_STARTS_AT = "2026-11-28T16:00:00+06:00";
 export const REGISTRATION_URL = "https://forms.gle/aBJekTAr4Rq1FX4h9";
 export const FACILITATORS = [
   {
-    name: "Md. Sakibul Huq Saki",
-    image: "/assets/courses/sakibul-huq-saki.webp",
-    qualification: "BSc & MS in Environmental Science (KU)",
-    role: "Program Coordinator",
-    experience:
-      "Over three years of professional experience in environmental consultancy, youth capacity building, training and workshop coordination, stakeholder engagement, and sustainable development initiatives.",
-  },
-  {
-    name: "Badhon Gupta",
-    image: "/assets/courses/badhon-gupta.jpeg",
-    qualification: "B.Sc. in Civil Engineering (SUB)",
-    role: "Program Co-Coordinator",
-    experience:
-      "Experienced in youth leadership, national event management, organizational coordination, engineering consultancy, and stakeholder engagement. Co-Coordinator of YSC-2025.",
-  },
-  {
     name: "Zarjes Kader",
     image: "/assets/courses/zarjes-kader.webp",
     qualification: "MSc in IWE (DUET)",
@@ -107,6 +91,22 @@ export const FACILITATORS = [
     role: "Course GIS Instructor | GIS & Remote Sensing Specialist",
     experience:
       "Over two years of professional experience in GIS-based national projects.",
+  },
+    {
+    name: "Md. Sakibul Huq Saki",
+    image: "/assets/courses/sakibul-huq-saki.webp",
+    qualification: "BSc & MS in Environmental Science (KU)",
+    role: "Program Coordinator",
+    experience:
+      "Over three years of professional experience in environmental consultancy, youth capacity building, training and workshop coordination, stakeholder engagement, and sustainable development initiatives.",
+  },
+  {
+    name: "Badhon Gupta",
+    image: "/assets/courses/badhon-gupta.jpeg",
+    qualification: "B.Sc. in Civil Engineering (SUB)",
+    role: "Assistant Program Coordinator",
+    experience:
+      "Experienced in youth leadership, national event management, organizational coordination, engineering consultancy, and stakeholder engagement. Co-Coordinator of YSC-2025.",
   },
 ];
 
